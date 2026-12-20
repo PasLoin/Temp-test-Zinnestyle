@@ -1,62 +1,58 @@
 {
   "version": 8,
-  "name": "Map · Chaos · 1797695059",
+  "name": "Map · Chaos · 1797782402",
   "metadata": {
     "brussels:map": {
       "name": "Map",
       "version": "1.0.0",
       "center": [
-        4.35116,
-        50.80266
+        4.44589,
+        50.88579
       ],
-      "zoom": 14.6,
-      "background": "#39faad",
-      "font": "#ebc645",
+      "zoom": 16.79,
+      "background": "#fe5076",
+      "font": "#ca092f",
       "glyphs": "https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf"
     },
     "brussels:config_hash": "ef964aa1fa41",
     "brussels:patterns": {
       "chaos-1": {
-        "file": "assets/icons/door_overhead.svg",
-        "size": 11
-      },
-      "chaos-4": {
-        "file": "assets/icons/fire_extinguisher.svg",
+        "file": "assets/icons/planter.svg",
         "size": 12
+      },
+      "chaos-2": {
+        "file": "assets/icons/life_ring.svg",
+        "size": 17,
+        "replace": {
+          "#000": "#26c725"
+        }
       },
       "grave_yard_christian": {
         "file": "assets/patterns/grave_yard_christian.svg",
-        "size": 60,
+        "size": 25,
         "replace": {
-          "#88b78e": "#9cc34e"
+          "#88b78e": "#e78173"
         }
       },
       "grave_yard_generic": {
         "file": "assets/patterns/grave_yard_generic.svg",
-        "size": 10,
+        "size": 62,
         "replace": {
-          "#88b78e": "#8b12e5"
-        }
-      },
-      "grave_yard_jewish": {
-        "file": "assets/patterns/grave_yard_jewish.svg",
-        "size": 12,
-        "replace": {
-          "#88b78e": "#81918b"
+          "#88b78e": "#eed6f4"
         }
       },
       "green-hatch": {
         "file": "assets/military_hatch.svg",
-        "size": 49,
+        "size": 64,
         "replace": {
-          "#bd4a72": "#47172d"
+          "#bd4a72": "#20babc"
         }
       },
       "military-hatch": {
         "file": "assets/military_hatch.svg",
-        "size": 15,
+        "size": 25,
         "replace": {
-          "#bd4a72": "#04cbb9"
+          "#bd4a72": "#b51baa"
         }
       }
     },
@@ -64,7 +60,7 @@
       {
         "id": "landuse",
         "label": "Occupation du sol",
-        "color": "#5b8be3",
+        "color": "#1bd198",
         "swatch": "fill",
         "visible": true,
         "layers": [],
@@ -72,7 +68,7 @@
           {
             "id": "allotments",
             "label": "Jardins familiaux",
-            "color": "#d03469",
+            "color": "#db7814",
             "swatch": "fill",
             "layers": [
               "landuse-allotments",
@@ -82,45 +78,46 @@
           {
             "id": "brownfield",
             "label": "Friche",
-            "color": "#eb491c",
+            "color": "#2ef53d",
             "swatch": "fill",
             "layers": [
-              "landuse-brownfield",
-              "landuse-brownfield-outline"
+              "landuse-brownfield"
             ]
           },
           {
             "id": "cemetery",
             "label": "Cimetière",
-            "color": "#06d7a0",
+            "color": "#7741df",
             "swatch": "fill",
             "layers": [
-              "landuse-cemetery"
+              "landuse-cemetery",
+              "landuse-cemetery-outline"
             ]
           },
           {
             "id": "commercial",
             "label": "Commercial",
-            "color": "#a56a06",
+            "color": "#02a83b",
             "swatch": "fill",
             "layers": [
               "landuse-commercial",
-              "landuse-commercial-hatch"
+              "landuse-commercial-outline"
             ]
           },
           {
             "id": "construction",
             "label": "Chantier",
-            "color": "#cc99e0",
+            "color": "#0d7e16",
             "swatch": "fill",
             "layers": [
-              "landuse-construction"
+              "landuse-construction",
+              "landuse-construction-outline"
             ]
           },
           {
             "id": "depot",
             "label": "Dépôt",
-            "color": "#739c1b",
+            "color": "#f99338",
             "swatch": "fill",
             "layers": [
               "landuse-depot"
@@ -129,26 +126,27 @@
           {
             "id": "education",
             "label": "Éducation",
-            "color": "#fd4b44",
+            "color": "#10850b",
             "swatch": "fill",
             "layers": [
-              "landuse-education",
-              "landuse-education-outline"
+              "landuse-education"
             ]
           },
           {
             "id": "farmland",
             "label": "Terres agricoles",
-            "color": "#6286e3",
+            "color": "#bf05f4",
             "swatch": "fill",
             "layers": [
-              "landuse-farmland"
+              "landuse-farmland",
+              "landuse-farmland-hatch",
+              "landuse-farmland-outline"
             ]
           },
           {
             "id": "farmyard",
             "label": "Cour de ferme",
-            "color": "#cf00a1",
+            "color": "#bf28c4",
             "swatch": "fill",
             "layers": [
               "landuse-farmyard"
@@ -157,7 +155,7 @@
           {
             "id": "garages",
             "label": "Garages",
-            "color": "#956b47",
+            "color": "#eda431",
             "swatch": "fill",
             "layers": [
               "landuse-garages",
@@ -168,36 +166,37 @@
           {
             "id": "greenfield",
             "label": "Terrain non bâti",
-            "color": "#518a68",
+            "color": "#b01823",
             "swatch": "fill",
             "layers": [
-              "landuse-greenfield"
+              "landuse-greenfield",
+              "landuse-greenfield-hatch",
+              "landuse-greenfield-outline"
             ]
           },
           {
             "id": "industrial",
             "label": "Industriel",
-            "color": "#acc8ec",
+            "color": "#0fd9b9",
             "swatch": "fill",
             "layers": [
               "landuse-industrial",
-              "landuse-industrial-hatch"
+              "landuse-industrial-outline"
             ]
           },
           {
             "id": "landfill",
             "label": "Décharge",
-            "color": "#f31441",
+            "color": "#1993b2",
             "swatch": "fill",
             "layers": [
-              "landuse-landfill",
-              "landuse-landfill-hatch"
+              "landuse-landfill"
             ]
           },
           {
             "id": "military",
             "label": "Militaire",
-            "color": "#6f2292",
+            "color": "#d2a3d8",
             "swatch": "fill",
             "layers": [
               "landuse-military",
@@ -207,57 +206,57 @@
           {
             "id": "quarry",
             "label": "Carrière",
-            "color": "#830cea",
+            "color": "#79d0e6",
             "swatch": "fill",
             "layers": [
               "landuse-quarry",
-              "landuse-quarry-hatch",
               "landuse-quarry-outline"
             ]
           },
           {
             "id": "railway",
             "label": "Emprise ferroviaire",
-            "color": "#14371c",
+            "color": "#d56bd4",
             "swatch": "fill",
             "layers": [
-              "landuse-railway"
+              "landuse-railway",
+              "landuse-railway-hatch",
+              "landuse-railway-outline"
             ]
           },
           {
             "id": "recreation_ground",
             "label": "Terrain de loisirs",
-            "color": "#3396d4",
+            "color": "#deb07d",
             "swatch": "fill",
             "layers": [
-              "landuse-recreation_ground",
-              "landuse-recreation_ground-outline"
+              "landuse-recreation_ground"
             ]
           },
           {
             "id": "religious",
             "label": "Religieux",
-            "color": "#897ae9",
+            "color": "#d8ff2a",
             "swatch": "fill",
             "layers": [
               "landuse-religious",
+              "landuse-religious-hatch",
               "landuse-religious-outline"
             ]
           },
           {
             "id": "residential",
             "label": "Résidentiel",
-            "color": "#28ff75",
+            "color": "#f236b4",
             "swatch": "fill",
             "layers": [
-              "landuse-residential",
-              "landuse-residential-outline"
+              "landuse-residential"
             ]
           },
           {
             "id": "retail",
             "label": "Commerces",
-            "color": "#3e3dca",
+            "color": "#cab327",
             "swatch": "fill",
             "layers": [
               "landuse-retail"
@@ -266,10 +265,11 @@
           {
             "id": "village_green",
             "label": "Pelouse communale",
-            "color": "#18c131",
+            "color": "#00711a",
             "swatch": "fill",
             "layers": [
               "landuse-village_green",
+              "landuse-village_green-hatch",
               "landuse-village_green-outline"
             ]
           }
@@ -278,20 +278,17 @@
       {
         "id": "green",
         "label": "Espaces verts",
-        "color": "#5dd4ab",
+        "color": "#a65708",
         "swatch": "fill",
         "visible": true,
         "layers": [
-          "green-hatch-chaos_4",
-          "green-hatch-grave_yard_christian",
-          "green-hatch-green_hatch",
-          "green-hatch-grave_yard_generic"
+          "green-hatch-chaos_1"
         ],
         "items": [
           {
             "id": "flowerbed",
             "label": "Parterres",
-            "color": "#4db14b",
+            "color": "#32866e",
             "swatch": "fill",
             "layers": [
               "green-flowerbed"
@@ -308,7 +305,7 @@
           {
             "id": "forest",
             "label": "Forêt",
-            "color": "#18b534",
+            "color": "#e7d40a",
             "swatch": "fill",
             "layers": [
               "green-forest"
@@ -325,7 +322,7 @@
           {
             "id": "garden",
             "label": "Jardins",
-            "color": "#ab8730",
+            "color": "#44e60f",
             "swatch": "fill",
             "layers": [
               "green-garden"
@@ -342,7 +339,7 @@
           {
             "id": "grass",
             "label": "Pelouse",
-            "color": "#35b992",
+            "color": "#66ea6b",
             "swatch": "fill",
             "layers": [
               "green-grass"
@@ -359,7 +356,7 @@
           {
             "id": "grassland",
             "label": "Prairie",
-            "color": "#663485",
+            "color": "#a1d808",
             "swatch": "fill",
             "layers": [
               "green-grassland"
@@ -376,7 +373,7 @@
           {
             "id": "heath",
             "label": "Lande",
-            "color": "#9d9e4e",
+            "color": "#895e70",
             "swatch": "fill",
             "layers": [
               "green-heath"
@@ -393,7 +390,7 @@
           {
             "id": "meadow",
             "label": "Pré",
-            "color": "#b0c130",
+            "color": "#527e35",
             "swatch": "fill",
             "layers": [
               "green-meadow"
@@ -410,7 +407,7 @@
           {
             "id": "park",
             "label": "Parcs",
-            "color": "#6dc786",
+            "color": "#6356fa",
             "swatch": "fill",
             "layers": [
               "green-park"
@@ -427,7 +424,7 @@
           {
             "id": "scrub",
             "label": "Broussailles",
-            "color": "#b773fb",
+            "color": "#7a0c6e",
             "swatch": "fill",
             "layers": [
               "green-scrub"
@@ -444,7 +441,7 @@
           {
             "id": "shrubbery",
             "label": "Massifs arbustifs",
-            "color": "#e08879",
+            "color": "#e9c81c",
             "swatch": "fill",
             "layers": [
               "green-shrubbery"
@@ -461,7 +458,7 @@
           {
             "id": "wood",
             "label": "Bois",
-            "color": "#1e22e2",
+            "color": "#1a74a1",
             "swatch": "fill",
             "layers": [
               "green-wood"
@@ -480,7 +477,7 @@
       {
         "id": "leisure",
         "label": "Loisirs",
-        "color": "#396a57",
+        "color": "#098aaa",
         "swatch": "fill",
         "visible": true,
         "layers": [
@@ -492,7 +489,7 @@
           {
             "id": "dog_park",
             "label": "Parc à chiens",
-            "color": "#d3ae8e",
+            "color": "#662812",
             "swatch": "fill",
             "layers": [],
             "filter": [
@@ -502,13 +499,12 @@
                 "leisure"
               ],
               "dog_park"
-            ],
-            "appear_at": 14
+            ]
           },
           {
             "id": "fitness_station",
             "label": "Fitness extérieur",
-            "color": "#0a83f1",
+            "color": "#848e65",
             "swatch": "fill",
             "layers": [],
             "filter": [
@@ -523,7 +519,7 @@
           {
             "id": "outdoor_seating",
             "label": "Terrasses",
-            "color": "#c279f1",
+            "color": "#fc65eb",
             "swatch": "fill",
             "layers": [],
             "filter": [
@@ -533,12 +529,13 @@
                 "leisure"
               ],
               "outdoor_seating"
-            ]
+            ],
+            "appear_at": 12
           },
           {
             "id": "pitch",
             "label": "Terrains de sport",
-            "color": "#1317c8",
+            "color": "#b03005",
             "swatch": "fill",
             "layers": [
               "pitch-sport-fill",
@@ -557,7 +554,7 @@
           {
             "id": "playground",
             "label": "Aires de jeux",
-            "color": "#33a7ef",
+            "color": "#89c2e6",
             "swatch": "fill",
             "layers": [],
             "filter": [
@@ -574,7 +571,7 @@
       {
         "id": "water",
         "label": "Eau",
-        "color": "#54849b",
+        "color": "#2d9234",
         "swatch": "fill",
         "visible": true,
         "layers": [
@@ -587,7 +584,7 @@
           {
             "id": "canal",
             "label": "Canal",
-            "color": "#c0e5e1",
+            "color": "#280577",
             "swatch": "line",
             "layers": [
               "waterway-canal"
@@ -604,7 +601,7 @@
           {
             "id": "ditch",
             "label": "Fossé",
-            "color": "#1111a6",
+            "color": "#4ddcd9",
             "swatch": "line",
             "layers": [
               "waterway-ditch"
@@ -621,7 +618,7 @@
           {
             "id": "river",
             "label": "Rivière",
-            "color": "#719d82",
+            "color": "#98f502",
             "swatch": "line",
             "layers": [
               "waterway-river"
@@ -638,7 +635,7 @@
           {
             "id": "stream",
             "label": "Ruisseau",
-            "color": "#0c4076",
+            "color": "#e41321",
             "swatch": "line",
             "layers": [
               "waterway-stream"
@@ -655,7 +652,7 @@
           {
             "id": "wetland",
             "label": "Zone humide",
-            "color": "#fa100a",
+            "color": "#a71ba6",
             "swatch": "fill",
             "layers": [
               "water-wetland"
@@ -674,7 +671,7 @@
       {
         "id": "trees",
         "label": "Arbres et haies",
-        "color": "#635d11",
+        "color": "#c09b3d",
         "swatch": "dot",
         "visible": true,
         "layers": [],
@@ -682,7 +679,7 @@
           {
             "id": "hedge",
             "label": "Haies",
-            "color": "#fd853e",
+            "color": "#dd66d1",
             "swatch": "line",
             "layers": [
               "trees-hedge"
@@ -691,7 +688,7 @@
           {
             "id": "tree",
             "label": "Arbres",
-            "color": "#a9e322",
+            "color": "#4d85c4",
             "swatch": "dot",
             "layers": [
               "trees-tree"
@@ -700,7 +697,7 @@
           {
             "id": "tree_row",
             "label": "Alignements d’arbres",
-            "color": "#4105d4",
+            "color": "#4863c2",
             "swatch": "line",
             "layers": [
               "trees-row-line",
@@ -712,20 +709,19 @@
       {
         "id": "buildings",
         "label": "Bâtiments",
-        "color": "#cb8842",
+        "color": "#636e13",
         "swatch": "fill",
-        "visible": true,
+        "visible": false,
         "layers": [
           "buildings-fill",
-          "buildings-outline",
-          "buildings-3d"
+          "buildings-outline"
         ],
         "items": []
       },
       {
         "id": "addresses",
         "label": "Numéros de rue",
-        "color": "#78fc7f",
+        "color": "#9892df",
         "swatch": "dot",
         "visible": true,
         "layers": [
@@ -736,7 +732,7 @@
       {
         "id": "roads",
         "label": "Routes",
-        "color": "#f75ea7",
+        "color": "#93618a",
         "swatch": "line",
         "visible": true,
         "layers": [
@@ -752,7 +748,7 @@
           {
             "id": "motorway",
             "label": "Autoroute",
-            "color": "#525b22",
+            "color": "#68bb26",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-motorway",
@@ -774,7 +770,7 @@
           {
             "id": "motorway_link",
             "label": "Bretelle d’autoroute",
-            "color": "#cae3da",
+            "color": "#c2d61f",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-motorway_link",
@@ -796,7 +792,7 @@
           {
             "id": "trunk",
             "label": "Voie rapide",
-            "color": "#c146b7",
+            "color": "#a1f94f",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-trunk",
@@ -818,7 +814,7 @@
           {
             "id": "trunk_link",
             "label": "Bretelle de voie rapide",
-            "color": "#37ed6a",
+            "color": "#9bbbe6",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-trunk_link",
@@ -840,7 +836,7 @@
           {
             "id": "primary",
             "label": "Route principale",
-            "color": "#9b5dea",
+            "color": "#048766",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-primary",
@@ -862,7 +858,7 @@
           {
             "id": "primary_link",
             "label": "Bretelle principale",
-            "color": "#7d2cfc",
+            "color": "#ca37a0",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-primary_link",
@@ -884,7 +880,7 @@
           {
             "id": "secondary",
             "label": "Route secondaire",
-            "color": "#ceeb18",
+            "color": "#c3ea37",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-secondary",
@@ -906,7 +902,7 @@
           {
             "id": "secondary_link",
             "label": "Bretelle secondaire",
-            "color": "#b9a4cb",
+            "color": "#26a31f",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-secondary_link",
@@ -928,7 +924,7 @@
           {
             "id": "tertiary",
             "label": "Route tertiaire",
-            "color": "#192897",
+            "color": "#06688f",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-tertiary",
@@ -950,7 +946,7 @@
           {
             "id": "tertiary_link",
             "label": "Bretelle tertiaire",
-            "color": "#896db5",
+            "color": "#922229",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-tertiary_link",
@@ -972,7 +968,7 @@
           {
             "id": "residential",
             "label": "Rue résidentielle",
-            "color": "#ef9531",
+            "color": "#e0dfca",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-residential",
@@ -994,7 +990,7 @@
           {
             "id": "unclassified",
             "label": "Route non classée",
-            "color": "#1347c1",
+            "color": "#de6a54",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-unclassified",
@@ -1016,7 +1012,7 @@
           {
             "id": "living_street",
             "label": "Zone de rencontre",
-            "color": "#ebb7bd",
+            "color": "#9b12f7",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-living_street",
@@ -1038,7 +1034,7 @@
           {
             "id": "service",
             "label": "Voie de service",
-            "color": "#4b56da",
+            "color": "#5bcfec",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-service",
@@ -1060,7 +1056,7 @@
           {
             "id": "busway",
             "label": "Site propre bus",
-            "color": "#c0a3fa",
+            "color": "#80ecb8",
             "swatch": "line",
             "layers": [
               "roads-tunnel-casing-busway",
@@ -1083,7 +1079,7 @@
           {
             "id": "track",
             "label": "Chemin agricole",
-            "color": "#910013",
+            "color": "#e11785",
             "swatch": "line",
             "layers": [
               "roads-tunnel-fill-track",
@@ -1104,7 +1100,7 @@
       {
         "id": "pedestrian",
         "label": "Piétons",
-        "color": "#c9d45b",
+        "color": "#8b0bad",
         "swatch": "line",
         "visible": true,
         "layers": [],
@@ -1112,7 +1108,7 @@
           {
             "id": "footway",
             "label": "Chemins piétons",
-            "color": "#c37f44",
+            "color": "#7dc77f",
             "swatch": "line",
             "layers": [
               "pedestrian-footway-casing",
@@ -1124,7 +1120,7 @@
           {
             "id": "path",
             "label": "Sentiers",
-            "color": "#8e1eeb",
+            "color": "#49874d",
             "swatch": "line",
             "layers": [
               "pedestrian-path-casing",
@@ -1136,7 +1132,7 @@
           {
             "id": "pedestrian",
             "label": "Rues piétonnes",
-            "color": "#1068c2",
+            "color": "#beb6c5",
             "swatch": "line",
             "layers": [
               "pedestrian-street-casing",
@@ -1146,7 +1142,7 @@
           {
             "id": "steps",
             "label": "Escaliers",
-            "color": "#46ed1d",
+            "color": "#bc247a",
             "swatch": "line",
             "layers": [
               "pedestrian-steps"
@@ -1157,9 +1153,9 @@
       {
         "id": "cycleway",
         "label": "Cyclable",
-        "color": "#334cba",
+        "color": "#352e23",
         "swatch": "line",
-        "visible": false,
+        "visible": true,
         "layers": [
           "cycleway",
           "cycleway-oneway-arrows"
@@ -1169,7 +1165,7 @@
       {
         "id": "railway",
         "label": "Ferroviaire",
-        "color": "#fe1161",
+        "color": "#0751f9",
         "swatch": "line",
         "visible": true,
         "layers": [
@@ -1179,7 +1175,7 @@
           {
             "id": "miniature",
             "label": "Miniature",
-            "color": "#e83a05",
+            "color": "#692e08",
             "swatch": "line",
             "layers": [
               "railway-miniature",
@@ -1197,7 +1193,7 @@
           {
             "id": "rail",
             "label": "Rail",
-            "color": "#9361e5",
+            "color": "#6aca26",
             "swatch": "line",
             "layers": [
               "railway-tunnel-rail-casing",
@@ -1219,7 +1215,7 @@
           {
             "id": "subway",
             "label": "Métro",
-            "color": "#832ef7",
+            "color": "#7c7e4a",
             "swatch": "line",
             "layers": [
               "railway-tunnel-subway",
@@ -1238,7 +1234,7 @@
           {
             "id": "tram",
             "label": "Tram",
-            "color": "#5b992f",
+            "color": "#166672",
             "swatch": "line",
             "layers": [
               "railway-tunnel-tram",
@@ -1259,7 +1255,7 @@
       {
         "id": "public_transport",
         "label": "Transport STIB",
-        "color": "#daf7e4",
+        "color": "#581e65",
         "swatch": "fill",
         "visible": true,
         "layers": [
@@ -1271,7 +1267,7 @@
           {
             "id": "tram",
             "label": "Tram",
-            "color": "#ba4ee4",
+            "color": "#990ca9",
             "swatch": "line",
             "layers": [],
             "filter": [
@@ -1287,7 +1283,7 @@
           {
             "id": "subway",
             "label": "Métro",
-            "color": "#3715ef",
+            "color": "#b542d0",
             "swatch": "line",
             "layers": [],
             "filter": [
@@ -1297,13 +1293,12 @@
                 "route"
               ],
               "subway"
-            ],
-            "appear_at": 13
+            ]
           },
           {
             "id": "bus",
             "label": "Bus",
-            "color": "#2e9cf9",
+            "color": "#a6c45d",
             "swatch": "line",
             "layers": [],
             "filter": [
@@ -1317,14 +1312,14 @@
           }
         ],
         "colors": [
-          "#759b0c",
-          "#4aa8d9"
+          "#bf1116",
+          "#b81c77"
         ]
       },
       {
         "id": "poi",
         "label": "POI",
-        "color": "#ac6138",
+        "color": "#55f67f",
         "swatch": "dot",
         "visible": true,
         "layers": [
@@ -1335,7 +1330,7 @@
           {
             "id": "company",
             "label": "Entreprises",
-            "color": "#b9b0c4",
+            "color": "#b7da13",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1345,12 +1340,13 @@
                 "office"
               ],
               "company"
-            ]
+            ],
+            "appear_at": 16
           },
           {
             "id": "memorial",
             "label": "Mémoriaux",
-            "color": "#ef97e5",
+            "color": "#1ade4f",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1360,14 +1356,15 @@
                 "historic"
               ],
               "memorial"
-            ]
+            ],
+            "appear_at": 16
           }
         ]
       },
       {
         "id": "street_furniture",
         "label": "Mobilier",
-        "color": "#62b5ef",
+        "color": "#7c8c69",
         "swatch": "dot",
         "visible": true,
         "layers": [
@@ -1377,7 +1374,7 @@
           {
             "id": "bench",
             "label": "Bancs",
-            "color": "#37c0aa",
+            "color": "#e6bca2",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1392,7 +1389,7 @@
           {
             "id": "lounger",
             "label": "Transats",
-            "color": "#99fe42",
+            "color": "#e394a3",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1407,7 +1404,7 @@
           {
             "id": "waste_basket",
             "label": "Poubelles",
-            "color": "#cc08ca",
+            "color": "#3fb67d",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1422,7 +1419,7 @@
           {
             "id": "vending_machine",
             "label": "Distributeurs",
-            "color": "#e8d8d7",
+            "color": "#de45bf",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1437,7 +1434,7 @@
           {
             "id": "atm",
             "label": "Distributeurs de billets",
-            "color": "#a1745c",
+            "color": "#9de283",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1452,7 +1449,7 @@
           {
             "id": "charging_station",
             "label": "Bornes de recharge",
-            "color": "#84b663",
+            "color": "#948988",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1467,7 +1464,7 @@
           {
             "id": "bicycle_rental",
             "label": "Vélos partagés",
-            "color": "#772815",
+            "color": "#fd4831",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1482,7 +1479,7 @@
           {
             "id": "car_sharing",
             "label": "Voitures partagées",
-            "color": "#bf993e",
+            "color": "#a47e81",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1497,7 +1494,7 @@
           {
             "id": "taxi",
             "label": "Stations de taxi",
-            "color": "#6d425d",
+            "color": "#e89f30",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1512,7 +1509,7 @@
           {
             "id": "parcel_locker",
             "label": "Consignes à colis",
-            "color": "#00e76b",
+            "color": "#55acd7",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1527,7 +1524,7 @@
           {
             "id": "toilets",
             "label": "Toilettes",
-            "color": "#5dd069",
+            "color": "#c621ea",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1542,7 +1539,7 @@
           {
             "id": "drinking_water",
             "label": "Eau potable",
-            "color": "#a1a4b7",
+            "color": "#379e4f",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1557,7 +1554,7 @@
           {
             "id": "fountain",
             "label": "Fontaines",
-            "color": "#747c6b",
+            "color": "#e180f3",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1572,7 +1569,7 @@
           {
             "id": "public_bookcase",
             "label": "Boîtes à livres",
-            "color": "#9c0d4b",
+            "color": "#4b8c87",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1587,7 +1584,7 @@
           {
             "id": "bicycle_repair_station",
             "label": "Réparation vélo",
-            "color": "#a46c41",
+            "color": "#1090cb",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1602,7 +1599,7 @@
           {
             "id": "dog_toilet",
             "label": "Canisites",
-            "color": "#bb49ef",
+            "color": "#946c43",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1617,7 +1614,7 @@
           {
             "id": "post_box",
             "label": "Boîtes aux lettres",
-            "color": "#c385c0",
+            "color": "#3ee208",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1632,7 +1629,7 @@
           {
             "id": "recycling",
             "label": "Recyclage",
-            "color": "#b93a0d",
+            "color": "#2dad07",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1647,7 +1644,7 @@
           {
             "id": "clock",
             "label": "Horloges",
-            "color": "#b0ade7",
+            "color": "#c37a28",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1662,7 +1659,7 @@
           {
             "id": "photo_booth",
             "label": "Photomatons",
-            "color": "#16790e",
+            "color": "#326a19",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1677,7 +1674,7 @@
           {
             "id": "give_box",
             "label": "Boîtes à dons",
-            "color": "#9c3a9a",
+            "color": "#6c32a3",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1692,7 +1689,7 @@
           {
             "id": "meeting_point",
             "label": "Points de rencontre",
-            "color": "#40af39",
+            "color": "#fef9b6",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1707,7 +1704,7 @@
           {
             "id": "bollard",
             "label": "Potelets",
-            "color": "#f14d42",
+            "color": "#4523bd",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1722,7 +1719,7 @@
           {
             "id": "gate",
             "label": "Portails",
-            "color": "#648cbf",
+            "color": "#93aa4f",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1737,7 +1734,7 @@
           {
             "id": "bus_trap",
             "label": "Sas Bus",
-            "color": "#3c3a33",
+            "color": "#82b75f",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1752,7 +1749,7 @@
           {
             "id": "cycle_barrier",
             "label": "Chicanes vélo",
-            "color": "#bf0e15",
+            "color": "#961711",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1767,7 +1764,7 @@
           {
             "id": "lift_gate",
             "label": "Barrières levantes",
-            "color": "#a2063a",
+            "color": "#caf68e",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1782,7 +1779,7 @@
           {
             "id": "planter",
             "label": "Bacs à plantes",
-            "color": "#4c4589",
+            "color": "#0cf7a2",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1797,7 +1794,7 @@
           {
             "id": "fence",
             "label": "Clôtures",
-            "color": "#b3e0eb",
+            "color": "#752b68",
             "swatch": "line",
             "layers": [
               "street-furniture-fence"
@@ -1814,7 +1811,7 @@
           {
             "id": "street_lamp",
             "label": "Lampadaires",
-            "color": "#54ca1f",
+            "color": "#7cf9cb",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1829,7 +1826,7 @@
           {
             "id": "entrance",
             "label": "Entrées",
-            "color": "#5b9b92",
+            "color": "#6b8d0d",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1840,7 +1837,7 @@
           {
             "id": "defibrillator",
             "label": "Défibrillateurs",
-            "color": "#e7d437",
+            "color": "#124eb8",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1855,7 +1852,7 @@
           {
             "id": "fire_hydrant",
             "label": "Bornes incendie",
-            "color": "#dbd581",
+            "color": "#e3a076",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1870,7 +1867,7 @@
           {
             "id": "fire_extinguisher",
             "label": "Extincteurs",
-            "color": "#fed9b8",
+            "color": "#f7b5a3",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1885,7 +1882,7 @@
           {
             "id": "fire_hose",
             "label": "Dévidoirs incendie",
-            "color": "#2a08ad",
+            "color": "#ca4b4e",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1900,7 +1897,7 @@
           {
             "id": "life_ring",
             "label": "Bouées de sauvetage",
-            "color": "#563493",
+            "color": "#5ee239",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1915,7 +1912,7 @@
           {
             "id": "phone",
             "label": "Téléphones d’urgence",
-            "color": "#366e02",
+            "color": "#6f66b0",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1930,7 +1927,7 @@
           {
             "id": "assembly_point",
             "label": "Points de rassemblement",
-            "color": "#8cac48",
+            "color": "#48e7c2",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1945,7 +1942,7 @@
           {
             "id": "artwork",
             "label": "Œuvres d’art",
-            "color": "#db6c56",
+            "color": "#f74846",
             "swatch": "dot",
             "layers": [],
             "filter": [
@@ -1962,7 +1959,7 @@
       {
         "id": "boundaries",
         "label": "Limites administratives",
-        "color": "#3f030f",
+        "color": "#4d6428",
         "swatch": "line",
         "visible": true,
         "layers": [
@@ -2058,9 +2055,9 @@
     },
     "brussels:lazy": {
       "before": "address-labels",
-      "level_height": 5.13,
-      "slab": 0.75,
-      "volume_ratio": 0.73,
+      "level_height": 4.82,
+      "slab": 0.58,
+      "volume_ratio": 0.33,
       "sources": {
         "building_parts": {
           "type": "vector",
@@ -2094,28 +2091,28 @@
                 "building:material"
               ],
               "bluestone",
-              "#d6a620",
+              "#f1eaec",
               "brick",
-              "#63f7b6",
+              "#c03198",
               "cement_block",
-              "#f12308",
+              "#41c814",
               "concrete",
-              "#2d24f6",
+              "#e52fc2",
               "glass",
-              "#1e07bb",
+              "#8e951a",
               "limestone",
-              "#378cc8",
+              "#a55f0b",
               "metal",
-              "#940e4b",
+              "#1a757a",
               "plaster",
-              "#b9d078",
+              "#80e4ae",
               "sandstone",
-              "#f6e2a7",
+              "#268967",
               "stone",
-              "#176f2a",
+              "#b57438",
               "wood",
-              "#ef9e8d",
-              "#cb8842"
+              "#ccd7d3",
+              "#636e13"
             ],
             "fill-extrusion-base": [
               "case",
@@ -2299,30 +2296,30 @@
                 "kind"
               ],
               "area",
-              "#eba102",
+              "#1d56cb",
               "arrow",
-              "#74a299",
+              "#b87a5c",
               "corridor",
-              "#cf30eb",
+              "#bcc19b",
               "elevator",
-              "#cbb734",
+              "#388f0a",
               "escalator",
-              "#773238",
+              "#eccfc6",
               "footway",
-              "#85bee3",
+              "#2d4f3f",
               "pedestrian",
-              "#aac00e",
+              "#30070b",
               "platform",
-              "#ea39ef",
+              "#d1ec98",
               "room",
-              "#7b8c1c",
+              "#eb3dcd",
               "steps",
-              "#488c15",
+              "#9d63f4",
               "wall",
-              "#240c59",
-              "#eba102"
+              "#b5b59c",
+              "#1d56cb"
             ],
-            "fill-extrusion-opacity": 0.19,
+            "fill-extrusion-opacity": 0.35,
             "fill-extrusion-base": [
               "+",
               [
@@ -2347,7 +2344,7 @@
                   ],
                   0
                 ],
-                5.13
+                4.82
               ],
               [
                 "match",
@@ -2401,7 +2398,7 @@
                   ],
                   0
                 ],
-                5.13
+                4.82
               ],
               [
                 "+",
@@ -2425,7 +2422,7 @@
                   0.15,
                   0
                 ],
-                0.75
+                0.58
               ]
             ]
           }
@@ -2466,30 +2463,30 @@
                 "kind"
               ],
               "area",
-              "#eba102",
+              "#1d56cb",
               "arrow",
-              "#74a299",
+              "#b87a5c",
               "corridor",
-              "#cf30eb",
+              "#bcc19b",
               "elevator",
-              "#cbb734",
+              "#388f0a",
               "escalator",
-              "#773238",
+              "#eccfc6",
               "footway",
-              "#85bee3",
+              "#2d4f3f",
               "pedestrian",
-              "#aac00e",
+              "#30070b",
               "platform",
-              "#ea39ef",
+              "#d1ec98",
               "room",
-              "#7b8c1c",
+              "#eb3dcd",
               "steps",
-              "#488c15",
+              "#9d63f4",
               "wall",
-              "#240c59",
-              "#eba102"
+              "#b5b59c",
+              "#1d56cb"
             ],
-            "fill-extrusion-opacity": 0.63,
+            "fill-extrusion-opacity": 0.73,
             "fill-extrusion-base": [
               "*",
               [
@@ -2512,7 +2509,7 @@
                 ],
                 0
               ],
-              5.13
+              4.82
             ],
             "fill-extrusion-height": [
               "+",
@@ -2545,9 +2542,9 @@
                   ],
                   0
                 ],
-                5.13
+                4.82
               ],
-              3.745
+              1.591
             ]
           }
         },
@@ -2585,28 +2582,28 @@
                 "kind"
               ],
               "area",
-              "#eba102",
+              "#1d56cb",
               "arrow",
-              "#74a299",
+              "#b87a5c",
               "corridor",
-              "#cf30eb",
+              "#bcc19b",
               "elevator",
-              "#cbb734",
+              "#388f0a",
               "escalator",
-              "#773238",
+              "#eccfc6",
               "footway",
-              "#85bee3",
+              "#2d4f3f",
               "pedestrian",
-              "#aac00e",
+              "#30070b",
               "platform",
-              "#ea39ef",
+              "#d1ec98",
               "room",
-              "#7b8c1c",
+              "#eb3dcd",
               "steps",
-              "#488c15",
+              "#9d63f4",
               "wall",
-              "#240c59",
-              "#eba102"
+              "#b5b59c",
+              "#1d56cb"
             ],
             "fill-extrusion-opacity": 1.0,
             "fill-extrusion-base": [
@@ -2640,9 +2637,9 @@
                   ],
                   0
                 ],
-                5.13
+                4.82
               ],
-              0.9
+              0.73
             ],
             "fill-extrusion-height": [
               "+",
@@ -2677,9 +2674,9 @@
                     ],
                     0
                   ],
-                  5.13
+                  4.82
                 ],
-                0.9
+                0.73
               ],
               0.12
             ]
@@ -2689,8 +2686,8 @@
     },
     "brussels:variant": {
       "id": "chaos",
-      "label": "Chaos · 1797695059",
-      "hash": "9d52cafe763c"
+      "label": "Chaos · 1797782402",
+      "hash": "a776f61f5956"
     }
   },
   "sources": {
@@ -2776,7 +2773,7 @@
       "id": "background",
       "type": "background",
       "paint": {
-        "background-color": "#39faad"
+        "background-color": "#fe5076"
       }
     },
     {
@@ -2793,29 +2790,10 @@
         "residential"
       ],
       "paint": {
-        "fill-color": "#28ff75",
-        "fill-opacity": 0.47
+        "fill-color": "#f236b4",
+        "fill-opacity": 0.81
       },
-      "minzoom": 13
-    },
-    {
-      "id": "landuse-residential-outline",
-      "type": "line",
-      "source": "landuse",
-      "source-layer": "landuse",
-      "filter": [
-        "==",
-        [
-          "get",
-          "landuse"
-        ],
-        "residential"
-      ],
-      "paint": {
-        "line-color": "#8a467c",
-        "line-width": 0.5
-      },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-industrial",
@@ -2831,17 +2809,16 @@
         "industrial"
       ],
       "paint": {
-        "fill-color": "#acc8ec",
-        "fill-opacity": 0.34
+        "fill-color": "#0fd9b9",
+        "fill-opacity": 0.4
       },
       "minzoom": 14
     },
     {
-      "id": "landuse-industrial-hatch",
-      "type": "fill",
+      "id": "landuse-industrial-outline",
+      "type": "line",
       "source": "landuse",
       "source-layer": "landuse",
-      "minzoom": 11,
       "filter": [
         "==",
         [
@@ -2851,8 +2828,10 @@
         "industrial"
       ],
       "paint": {
-        "fill-pattern": "grave_yard_generic"
-      }
+        "line-color": "#2b366f",
+        "line-width": 0.5
+      },
+      "minzoom": 14
     },
     {
       "id": "landuse-commercial",
@@ -2868,17 +2847,16 @@
         "commercial"
       ],
       "paint": {
-        "fill-color": "#a56a06",
-        "fill-opacity": 0.43
+        "fill-color": "#02a83b",
+        "fill-opacity": 0.62
       },
       "minzoom": 14
     },
     {
-      "id": "landuse-commercial-hatch",
-      "type": "fill",
+      "id": "landuse-commercial-outline",
+      "type": "line",
       "source": "landuse",
       "source-layer": "landuse",
-      "minzoom": 14,
       "filter": [
         "==",
         [
@@ -2888,8 +2866,10 @@
         "commercial"
       ],
       "paint": {
-        "fill-pattern": "green-hatch"
-      }
+        "line-color": "#5633d1",
+        "line-width": 0.5
+      },
+      "minzoom": 14
     },
     {
       "id": "landuse-retail",
@@ -2905,10 +2885,10 @@
         "retail"
       ],
       "paint": {
-        "fill-color": "#3e3dca",
-        "fill-opacity": 0.5
+        "fill-color": "#cab327",
+        "fill-opacity": 0.43
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-railway",
@@ -2924,10 +2904,47 @@
         "railway"
       ],
       "paint": {
-        "fill-color": "#14371c",
-        "fill-opacity": 0.84
+        "fill-color": "#d56bd4",
+        "fill-opacity": 0.67
       },
-      "minzoom": 13
+      "minzoom": 11
+    },
+    {
+      "id": "landuse-railway-hatch",
+      "type": "fill",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "minzoom": 12,
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "railway"
+      ],
+      "paint": {
+        "fill-pattern": "green-hatch"
+      }
+    },
+    {
+      "id": "landuse-railway-outline",
+      "type": "line",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "railway"
+      ],
+      "paint": {
+        "line-color": "#ac9495",
+        "line-width": 0.5
+      },
+      "minzoom": 11
     },
     {
       "id": "landuse-education",
@@ -2943,29 +2960,10 @@
         "education"
       ],
       "paint": {
-        "fill-color": "#fd4b44",
-        "fill-opacity": 0.58
+        "fill-color": "#10850b",
+        "fill-opacity": 0.64
       },
-      "minzoom": 13
-    },
-    {
-      "id": "landuse-education-outline",
-      "type": "line",
-      "source": "landuse",
-      "source-layer": "landuse",
-      "filter": [
-        "==",
-        [
-          "get",
-          "landuse"
-        ],
-        "education"
-      ],
-      "paint": {
-        "line-color": "#dc32c7",
-        "line-width": 0.5
-      },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-farmland",
@@ -2981,10 +2979,47 @@
         "farmland"
       ],
       "paint": {
-        "fill-color": "#6286e3",
-        "fill-opacity": 0.26
+        "fill-color": "#bf05f4",
+        "fill-opacity": 0.55
       },
-      "minzoom": 11
+      "minzoom": 14
+    },
+    {
+      "id": "landuse-farmland-hatch",
+      "type": "fill",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "minzoom": 10,
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "farmland"
+      ],
+      "paint": {
+        "fill-pattern": "chaos-2"
+      }
+    },
+    {
+      "id": "landuse-farmland-outline",
+      "type": "line",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "farmland"
+      ],
+      "paint": {
+        "line-color": "#e784d6",
+        "line-width": 0.5
+      },
+      "minzoom": 14
     },
     {
       "id": "landuse-farmyard",
@@ -3000,10 +3035,10 @@
         "farmyard"
       ],
       "paint": {
-        "fill-color": "#cf00a1",
-        "fill-opacity": 0.54
+        "fill-color": "#bf28c4",
+        "fill-opacity": 0.57
       },
-      "minzoom": 13
+      "minzoom": 12
     },
     {
       "id": "landuse-brownfield",
@@ -3019,29 +3054,10 @@
         "brownfield"
       ],
       "paint": {
-        "fill-color": "#eb491c",
-        "fill-opacity": 0.3
+        "fill-color": "#2ef53d",
+        "fill-opacity": 0.94
       },
-      "minzoom": 12
-    },
-    {
-      "id": "landuse-brownfield-outline",
-      "type": "line",
-      "source": "landuse",
-      "source-layer": "landuse",
-      "filter": [
-        "==",
-        [
-          "get",
-          "landuse"
-        ],
-        "brownfield"
-      ],
-      "paint": {
-        "line-color": "#6e49e1",
-        "line-width": 0.5
-      },
-      "minzoom": 12
+      "minzoom": 14
     },
     {
       "id": "landuse-greenfield",
@@ -3057,10 +3073,47 @@
         "greenfield"
       ],
       "paint": {
-        "fill-color": "#518a68",
-        "fill-opacity": 0.17
+        "fill-color": "#b01823",
+        "fill-opacity": 0.51
       },
-      "minzoom": 13
+      "minzoom": 14
+    },
+    {
+      "id": "landuse-greenfield-hatch",
+      "type": "fill",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "minzoom": 11,
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "greenfield"
+      ],
+      "paint": {
+        "fill-pattern": "military-hatch"
+      }
+    },
+    {
+      "id": "landuse-greenfield-outline",
+      "type": "line",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "greenfield"
+      ],
+      "paint": {
+        "line-color": "#d1af0b",
+        "line-width": 0.5
+      },
+      "minzoom": 14
     },
     {
       "id": "landuse-construction",
@@ -3076,10 +3129,29 @@
         "construction"
       ],
       "paint": {
-        "fill-color": "#cc99e0",
-        "fill-opacity": 0.23
+        "fill-color": "#0d7e16",
+        "fill-opacity": 0.69
       },
-      "minzoom": 13
+      "minzoom": 12
+    },
+    {
+      "id": "landuse-construction-outline",
+      "type": "line",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "construction"
+      ],
+      "paint": {
+        "line-color": "#33742c",
+        "line-width": 0.5
+      },
+      "minzoom": 12
     },
     {
       "id": "landuse-landfill",
@@ -3095,28 +3167,10 @@
         "landfill"
       ],
       "paint": {
-        "fill-color": "#f31441",
-        "fill-opacity": 0.29
+        "fill-color": "#1993b2",
+        "fill-opacity": 0.42
       },
-      "minzoom": 13
-    },
-    {
-      "id": "landuse-landfill-hatch",
-      "type": "fill",
-      "source": "landuse",
-      "source-layer": "landuse",
-      "minzoom": 11,
-      "filter": [
-        "==",
-        [
-          "get",
-          "landuse"
-        ],
-        "landfill"
-      ],
-      "paint": {
-        "fill-pattern": "chaos-1"
-      }
+      "minzoom": 14
     },
     {
       "id": "landuse-allotments",
@@ -3132,17 +3186,17 @@
         "allotments"
       ],
       "paint": {
-        "fill-color": "#d03469",
-        "fill-opacity": 0.82
+        "fill-color": "#db7814",
+        "fill-opacity": 0.64
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-allotments-hatch",
       "type": "fill",
       "source": "landuse",
       "source-layer": "landuse",
-      "minzoom": 11,
+      "minzoom": 10,
       "filter": [
         "==",
         [
@@ -3152,7 +3206,7 @@
         "allotments"
       ],
       "paint": {
-        "fill-pattern": "military-hatch"
+        "fill-pattern": "chaos-2"
       }
     },
     {
@@ -3169,10 +3223,29 @@
         "cemetery"
       ],
       "paint": {
-        "fill-color": "#06d7a0",
-        "fill-opacity": 0.52
+        "fill-color": "#7741df",
+        "fill-opacity": 0.19
       },
-      "minzoom": 13
+      "minzoom": 14
+    },
+    {
+      "id": "landuse-cemetery-outline",
+      "type": "line",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "cemetery"
+      ],
+      "paint": {
+        "line-color": "#cb39a8",
+        "line-width": 0.5
+      },
+      "minzoom": 14
     },
     {
       "id": "landuse-garages",
@@ -3188,17 +3261,17 @@
         "garages"
       ],
       "paint": {
-        "fill-color": "#956b47",
-        "fill-opacity": 0.26
+        "fill-color": "#eda431",
+        "fill-opacity": 0.15
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-garages-hatch",
       "type": "fill",
       "source": "landuse",
       "source-layer": "landuse",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "==",
         [
@@ -3208,7 +3281,7 @@
         "garages"
       ],
       "paint": {
-        "fill-pattern": "chaos-1"
+        "fill-pattern": "grave_yard_christian"
       }
     },
     {
@@ -3225,10 +3298,10 @@
         "garages"
       ],
       "paint": {
-        "line-color": "#e986db",
+        "line-color": "#c63c00",
         "line-width": 0.5
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-depot",
@@ -3244,10 +3317,10 @@
         "depot"
       ],
       "paint": {
-        "fill-color": "#739c1b",
-        "fill-opacity": 0.45
+        "fill-color": "#f99338",
+        "fill-opacity": 0.5
       },
-      "minzoom": 13
+      "minzoom": 11
     },
     {
       "id": "landuse-quarry",
@@ -3263,28 +3336,10 @@
         "quarry"
       ],
       "paint": {
-        "fill-color": "#830cea",
-        "fill-opacity": 0.3
+        "fill-color": "#79d0e6",
+        "fill-opacity": 0.78
       },
-      "minzoom": 13
-    },
-    {
-      "id": "landuse-quarry-hatch",
-      "type": "fill",
-      "source": "landuse",
-      "source-layer": "landuse",
-      "minzoom": 14,
-      "filter": [
-        "==",
-        [
-          "get",
-          "landuse"
-        ],
-        "quarry"
-      ],
-      "paint": {
-        "fill-pattern": "grave_yard_jewish"
-      }
+      "minzoom": 14
     },
     {
       "id": "landuse-quarry-outline",
@@ -3300,10 +3355,10 @@
         "quarry"
       ],
       "paint": {
-        "line-color": "#2f2f7c",
+        "line-color": "#87a659",
         "line-width": 0.5
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-religious",
@@ -3319,10 +3374,28 @@
         "religious"
       ],
       "paint": {
-        "fill-color": "#897ae9",
-        "fill-opacity": 0.47
+        "fill-color": "#d8ff2a",
+        "fill-opacity": 0.59
       },
-      "minzoom": 13
+      "minzoom": 14
+    },
+    {
+      "id": "landuse-religious-hatch",
+      "type": "fill",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "minzoom": 14,
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "religious"
+      ],
+      "paint": {
+        "fill-pattern": "grave_yard_generic"
+      }
     },
     {
       "id": "landuse-religious-outline",
@@ -3338,10 +3411,10 @@
         "religious"
       ],
       "paint": {
-        "line-color": "#f18c4a",
+        "line-color": "#c12653",
         "line-width": 0.5
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-recreation_ground",
@@ -3357,29 +3430,10 @@
         "recreation_ground"
       ],
       "paint": {
-        "fill-color": "#3396d4",
-        "fill-opacity": 0.42
+        "fill-color": "#deb07d",
+        "fill-opacity": 0.27
       },
-      "minzoom": 13
-    },
-    {
-      "id": "landuse-recreation_ground-outline",
-      "type": "line",
-      "source": "landuse",
-      "source-layer": "landuse",
-      "filter": [
-        "==",
-        [
-          "get",
-          "landuse"
-        ],
-        "recreation_ground"
-      ],
-      "paint": {
-        "line-color": "#d57684",
-        "line-width": 0.5
-      },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "landuse-village_green",
@@ -3395,10 +3449,27 @@
         "village_green"
       ],
       "paint": {
-        "fill-color": "#18c131",
-        "fill-opacity": 0.37
-      },
-      "minzoom": 12
+        "fill-color": "#00711a",
+        "fill-opacity": 0.23
+      }
+    },
+    {
+      "id": "landuse-village_green-hatch",
+      "type": "fill",
+      "source": "landuse",
+      "source-layer": "landuse",
+      "minzoom": 11,
+      "filter": [
+        "==",
+        [
+          "get",
+          "landuse"
+        ],
+        "village_green"
+      ],
+      "paint": {
+        "fill-pattern": "grave_yard_christian"
+      }
     },
     {
       "id": "landuse-village_green-outline",
@@ -3414,10 +3485,9 @@
         "village_green"
       ],
       "paint": {
-        "line-color": "#847f0c",
+        "line-color": "#965680",
         "line-width": 0.5
-      },
-      "minzoom": 12
+      }
     },
     {
       "id": "landuse-military",
@@ -3433,17 +3503,16 @@
         "military"
       ],
       "paint": {
-        "fill-color": "#6f2292",
-        "fill-opacity": 0.64
-      },
-      "minzoom": 13
+        "fill-color": "#d2a3d8",
+        "fill-opacity": 0.3
+      }
     },
     {
       "id": "landuse-military-hatch",
       "type": "fill",
       "source": "landuse",
       "source-layer": "landuse",
-      "minzoom": 10,
+      "minzoom": 13,
       "filter": [
         "==",
         [
@@ -3453,7 +3522,7 @@
         "military"
       ],
       "paint": {
-        "fill-pattern": "chaos-4"
+        "fill-pattern": "military-hatch"
       }
     },
     {
@@ -3480,12 +3549,12 @@
             ],
             "private"
           ],
-          "#0e9bef",
-          "#6dc786"
+          "#9c4f0e",
+          "#6356fa"
         ],
-        "fill-opacity": 0.17
+        "fill-opacity": 0.4
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-garden",
@@ -3511,12 +3580,11 @@
             ],
             "private"
           ],
-          "#2a4148",
-          "#ab8730"
+          "#72c19d",
+          "#44e60f"
         ],
-        "fill-opacity": 0.26
-      },
-      "minzoom": 11
+        "fill-opacity": 0.89
+      }
     },
     {
       "id": "green-forest",
@@ -3542,12 +3610,11 @@
             ],
             "private"
           ],
-          "#4de30a",
-          "#18b534"
+          "#f3f009",
+          "#e7d40a"
         ],
-        "fill-opacity": 0.78
-      },
-      "minzoom": 11
+        "fill-opacity": 0.75
+      }
     },
     {
       "id": "green-wood",
@@ -3573,12 +3640,12 @@
             ],
             "private"
           ],
-          "#bcb56c",
-          "#1e22e2"
+          "#38508c",
+          "#1a74a1"
         ],
-        "fill-opacity": 0.45
+        "fill-opacity": 0.5
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-scrub",
@@ -3594,10 +3661,10 @@
         "scrub"
       ],
       "paint": {
-        "fill-color": "#b773fb",
-        "fill-opacity": 0.65
+        "fill-color": "#7a0c6e",
+        "fill-opacity": 0.89
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-shrubbery",
@@ -3623,12 +3690,12 @@
             ],
             "private"
           ],
-          "#4047ae",
-          "#e08879"
+          "#3972a5",
+          "#e9c81c"
         ],
-        "fill-opacity": 0.69
+        "fill-opacity": 0.55
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-heath",
@@ -3654,12 +3721,12 @@
             ],
             "private"
           ],
-          "#fd0081",
-          "#9d9e4e"
+          "#851589",
+          "#895e70"
         ],
-        "fill-opacity": 0.51
+        "fill-opacity": 0.9
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-grass",
@@ -3685,12 +3752,12 @@
             ],
             "private"
           ],
-          "#08718d",
-          "#35b992"
+          "#dc214b",
+          "#66ea6b"
         ],
-        "fill-opacity": 0.76
+        "fill-opacity": 0.47
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-grassland",
@@ -3716,12 +3783,12 @@
             ],
             "private"
           ],
-          "#c8bd04",
-          "#663485"
+          "#7a3fd1",
+          "#a1d808"
         ],
-        "fill-opacity": 0.86
+        "fill-opacity": 0.59
       },
-      "minzoom": 13
+      "minzoom": 14
     },
     {
       "id": "green-meadow",
@@ -3747,12 +3814,12 @@
             ],
             "private"
           ],
-          "#2f7210",
-          "#b0c130"
+          "#31862f",
+          "#527e35"
         ],
-        "fill-opacity": 0.91
+        "fill-opacity": 0.88
       },
-      "minzoom": 11
+      "minzoom": 14
     },
     {
       "id": "green-flowerbed",
@@ -3778,77 +3845,15 @@
             ],
             "private"
           ],
-          "#f520af",
-          "#4db14b"
+          "#8bb517",
+          "#32866e"
         ],
-        "fill-opacity": 0.51
+        "fill-opacity": 0.65
       },
-      "minzoom": 11
+      "minzoom": 13
     },
     {
-      "id": "green-hatch-chaos_4",
-      "type": "fill",
-      "source": "green",
-      "source-layer": "green",
-      "filter": [
-        "all",
-        [
-          "any",
-          [
-            "==",
-            [
-              "get",
-              "leisure"
-            ],
-            "park"
-          ]
-        ],
-        [
-          "==",
-          [
-            "get",
-            "access"
-          ],
-          "private"
-        ]
-      ],
-      "paint": {
-        "fill-pattern": "chaos-4"
-      }
-    },
-    {
-      "id": "green-hatch-grave_yard_christian",
-      "type": "fill",
-      "source": "green",
-      "source-layer": "green",
-      "filter": [
-        "all",
-        [
-          "any",
-          [
-            "==",
-            [
-              "get",
-              "landuse"
-            ],
-            "forest"
-          ]
-        ],
-        [
-          "==",
-          [
-            "get",
-            "access"
-          ],
-          "private"
-        ]
-      ],
-      "paint": {
-        "fill-pattern": "grave_yard_christian"
-      }
-    },
-    {
-      "id": "green-hatch-green_hatch",
+      "id": "green-hatch-chaos_1",
       "type": "fill",
       "source": "green",
       "source-layer": "green",
@@ -3863,14 +3868,6 @@
               "natural"
             ],
             "scrub"
-          ],
-          [
-            "==",
-            [
-              "get",
-              "landuse"
-            ],
-            "meadow"
           ]
         ],
         [
@@ -3883,46 +3880,7 @@
         ]
       ],
       "paint": {
-        "fill-pattern": "green-hatch"
-      }
-    },
-    {
-      "id": "green-hatch-grave_yard_generic",
-      "type": "fill",
-      "source": "green",
-      "source-layer": "green",
-      "filter": [
-        "all",
-        [
-          "any",
-          [
-            "==",
-            [
-              "get",
-              "landuse"
-            ],
-            "grass"
-          ],
-          [
-            "==",
-            [
-              "get",
-              "natural"
-            ],
-            "grassland"
-          ]
-        ],
-        [
-          "==",
-          [
-            "get",
-            "access"
-          ],
-          "private"
-        ]
-      ],
-      "paint": {
-        "fill-pattern": "grave_yard_generic"
+        "fill-pattern": "chaos-1"
       }
     },
     {
@@ -3965,7 +3923,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#54849b"
+        "fill-color": "#2d9234"
       }
     },
     {
@@ -3992,8 +3950,8 @@
         ]
       ],
       "paint": {
-        "fill-color": "#fa100a",
-        "fill-opacity": 0.16
+        "fill-color": "#a71ba6",
+        "fill-opacity": 0.38
       }
     },
     {
@@ -4037,7 +3995,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#54849b",
+        "line-color": "#2d9234",
         "line-width": [
           "interpolate",
           [
@@ -4094,7 +4052,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#54849b",
+        "line-color": "#2d9234",
         "line-width": [
           "interpolate",
           [
@@ -4151,7 +4109,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#54849b",
+        "line-color": "#2d9234",
         "line-width": [
           "interpolate",
           [
@@ -4208,7 +4166,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#54849b",
+        "line-color": "#2d9234",
         "line-width": [
           "interpolate",
           [
@@ -4271,7 +4229,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#54849b",
+        "line-color": "#2d9234",
         "line-width": [
           "interpolate",
           [
@@ -4322,7 +4280,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#54849b",
+        "line-color": "#2d9234",
         "line-dasharray": [
           2,
           2
@@ -4377,7 +4335,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#27706b",
+        "line-color": "#13a165",
         "line-opacity": 0.4,
         "line-width": [
           "interpolate",
@@ -4414,16 +4372,16 @@
             "leisure"
           ],
           "dog_park",
-          "#d3ae8e",
+          "#662812",
           "fitness_station",
-          "#0a83f1",
+          "#848e65",
           "outdoor_seating",
-          "#c279f1",
+          "#fc65eb",
           "pitch",
-          "#1317c8",
+          "#b03005",
           "playground",
-          "#33a7ef",
-          "#396a57"
+          "#89c2e6",
+          "#098aaa"
         ],
         "fill-opacity": 1.0
       }
@@ -4447,11 +4405,9 @@
             "get",
             "leisure"
           ],
-          "fitness_station",
-          "#295d6e",
           "pitch",
-          "#58329f",
-          "#2769db"
+          "#7733e4",
+          "#71c267"
         ],
         "line-width": 0.5
       }
@@ -4495,14 +4451,14 @@
             "sport_render"
           ],
           "basketball",
-          "#c64cc1",
+          "#9dd9fb",
           "boules",
-          "#c501a3",
+          "#cdc69c",
           "soccer",
-          "#ba3455",
+          "#0a6b20",
           "tennis",
-          "#b3cca4",
-          "#ba80aa"
+          "#bcdd85",
+          "#3a0b67"
         ],
         "fill-opacity": 1.0
       }
@@ -4546,14 +4502,14 @@
             "sport_render"
           ],
           "basketball",
-          "#724c8a",
+          "#ac33a6",
           "boules",
-          "#dd6dca",
+          "#24cd65",
           "soccer",
-          "#88438e",
+          "#07ea09",
           "tennis",
-          "#52c60b",
-          "#72c864"
+          "#ba483d",
+          "#925395"
         ],
         "line-width": 0.8
       }
@@ -4563,9 +4519,9 @@
       "type": "fill",
       "source": "buildings",
       "source-layer": "buildings",
-      "minzoom": 14,
+      "minzoom": 17,
       "paint": {
-        "fill-color": "#cb8842"
+        "fill-color": "#636e13"
       }
     },
     {
@@ -4573,9 +4529,9 @@
       "type": "line",
       "source": "buildings",
       "source-layer": "buildings",
-      "minzoom": 14,
+      "minzoom": 17,
       "paint": {
-        "line-color": "#d178e6",
+        "line-color": "#ae5d85",
         "line-width": 0.5
       }
     },
@@ -4608,7 +4564,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#fd853e",
+        "line-color": "#dd66d1",
         "line-width": [
           "interpolate",
           [
@@ -4622,7 +4578,7 @@
           18,
           3.5
         ],
-        "line-opacity": 0.76
+        "line-opacity": 0.48
       }
     },
     {
@@ -4654,7 +4610,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#4105d4",
+        "line-color": "#4863c2",
         "line-width": [
           "interpolate",
           [
@@ -4668,7 +4624,7 @@
           18,
           1.5
         ],
-        "line-opacity": 0.36
+        "line-opacity": 0.51
       }
     },
     {
@@ -4787,12 +4743,12 @@
             "leaf_type"
           ],
           "broadleaved",
-          "#ac0ee0",
+          "#bd429a",
           "needleleaved",
-          "#28ffc6",
-          "#a9e322"
+          "#026273",
+          "#4d85c4"
         ],
-        "text-halo-color": "#39faad",
+        "text-halo-color": "#fe5076",
         "text-halo-width": 0.8
       }
     },
@@ -4893,12 +4849,12 @@
             "leaf_type"
           ],
           "broadleaved",
-          "#ac0ee0",
+          "#bd429a",
           "needleleaved",
-          "#28ffc6",
-          "#a9e322"
+          "#026273",
+          "#4d85c4"
         ],
-        "text-halo-color": "#39faad",
+        "text-halo-color": "#fe5076",
         "text-halo-width": 0.9
       }
     },
@@ -4937,7 +4893,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#1d3421",
+        "line-color": "#5f67ee",
         "line-width": [
           "interpolate",
           [
@@ -4993,7 +4949,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#1d3421",
+        "line-color": "#5f67ee",
         "line-width": [
           "interpolate",
           [
@@ -5019,7 +4975,7 @@
       "type": "line",
       "source": "railway",
       "source-layer": "railway",
-      "minzoom": 15,
+      "minzoom": 12,
       "filter": [
         "all",
         [
@@ -5049,7 +5005,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#5a92e7",
+        "line-color": "#bf4d5e",
         "line-width": [
           "interpolate",
           [
@@ -5105,7 +5061,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#8d78e2",
+        "line-color": "#5a8569",
         "line-width": [
           "interpolate",
           [
@@ -5172,7 +5128,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#9361e5",
+        "line-color": "#6aca26",
         "line-width": [
           "interpolate",
           [
@@ -5190,7 +5146,7 @@
           0.2,
           4
         ],
-        "line-opacity": 0.62
+        "line-opacity": 0.31
       }
     },
     {
@@ -5239,7 +5195,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#9361e5",
+        "line-color": "#6aca26",
         "line-width": [
           "interpolate",
           [
@@ -5253,7 +5209,7 @@
           18,
           2
         ],
-        "line-opacity": 0.62
+        "line-opacity": 0.31
       }
     },
     {
@@ -5291,7 +5247,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#70a48f",
+        "line-color": "#97038c",
         "line-width": [
           "interpolate",
           [
@@ -5337,7 +5293,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#9361e5",
+        "line-color": "#6aca26",
         "line-width": [
           "interpolate",
           [
@@ -5355,7 +5311,7 @@
           0.2,
           4
         ],
-        "line-opacity": 0.62
+        "line-opacity": 0.31
       }
     },
     {
@@ -5387,7 +5343,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#9361e5",
+        "line-color": "#6aca26",
         "line-width": [
           "interpolate",
           [
@@ -5401,7 +5357,7 @@
           18,
           2
         ],
-        "line-opacity": 0.62
+        "line-opacity": 0.31
       }
     },
     {
@@ -5409,7 +5365,7 @@
       "type": "line",
       "source": "railway",
       "source-layer": "railway",
-      "minzoom": 15,
+      "minzoom": 12,
       "filter": [
         "all",
         [
@@ -5450,7 +5406,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#832ef7",
+        "line-color": "#7c7e4a",
         "line-width": [
           "interpolate",
           [
@@ -5464,7 +5420,7 @@
           18,
           2
         ],
-        "line-opacity": 0.86
+        "line-opacity": 0.9
       }
     },
     {
@@ -5472,7 +5428,7 @@
       "type": "line",
       "source": "railway",
       "source-layer": "railway",
-      "minzoom": 15,
+      "minzoom": 12,
       "filter": [
         "all",
         [
@@ -5496,7 +5452,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#832ef7",
+        "line-color": "#7c7e4a",
         "line-width": [
           "interpolate",
           [
@@ -5510,7 +5466,7 @@
           18,
           2
         ],
-        "line-opacity": 0.86
+        "line-opacity": 0.9
       }
     },
     {
@@ -5559,7 +5515,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#5b992f",
+        "line-color": "#166672",
         "line-width": [
           "interpolate",
           [
@@ -5573,7 +5529,7 @@
           18,
           1.5
         ],
-        "line-opacity": 0.71
+        "line-opacity": 0.31
       }
     },
     {
@@ -5605,7 +5561,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#5b992f",
+        "line-color": "#166672",
         "line-width": [
           "interpolate",
           [
@@ -5619,7 +5575,7 @@
           18,
           1.5
         ],
-        "line-opacity": 0.71
+        "line-opacity": 0.31
       }
     },
     {
@@ -5668,7 +5624,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#e83a05",
+        "line-color": "#692e08",
         "line-width": [
           "interpolate",
           [
@@ -5682,7 +5638,7 @@
           18,
           1
         ],
-        "line-opacity": 0.15
+        "line-opacity": 0.7
       }
     },
     {
@@ -5714,7 +5670,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#e83a05",
+        "line-color": "#692e08",
         "line-width": [
           "interpolate",
           [
@@ -5728,7 +5684,7 @@
           18,
           1
         ],
-        "line-opacity": 0.15
+        "line-opacity": 0.7
       }
     },
     {
@@ -5736,13 +5692,13 @@
       "type": "line",
       "source": "public_transport",
       "source-layer": "public_transport",
-      "minzoom": 10,
+      "minzoom": 12,
       "layout": {
         "line-join": "round",
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "#dba6f5",
+        "line-color": "#64f873",
         "line-width": [
           "interpolate",
           [
@@ -5751,7 +5707,7 @@
           [
             "zoom"
           ],
-          10,
+          12,
           3,
           18,
           9
@@ -5764,7 +5720,7 @@
       "type": "line",
       "source": "public_transport",
       "source-layer": "public_transport",
-      "minzoom": 10,
+      "minzoom": 12,
       "layout": {
         "line-join": "round",
         "line-cap": "round"
@@ -5783,12 +5739,12 @@
               "route"
             ],
             "tram",
-            "#ba4ee4",
+            "#990ca9",
             "subway",
-            "#3715ef",
+            "#b542d0",
             "bus",
-            "#2e9cf9",
-            "#daf7e4"
+            "#a6c45d",
+            "#581e65"
           ]
         ],
         "line-width": [
@@ -5799,7 +5755,7 @@
           [
             "zoom"
           ],
-          10,
+          12,
           1.5,
           18,
           5
@@ -5844,7 +5800,7 @@
         ]
       },
       "paint": {
-        "fill-color": "#b333da",
+        "fill-color": "#d4b431",
         "fill-opacity": 0.1
       }
     },
@@ -5877,7 +5833,7 @@
         ]
       },
       "paint": {
-        "line-color": "#046fa5",
+        "line-color": "#2590cc",
         "line-width": 2,
         "line-dasharray": [
           2,
@@ -5924,7 +5880,7 @@
         ]
       },
       "paint": {
-        "line-color": "#b333da",
+        "line-color": "#d4b431",
         "line-opacity": 0.3,
         "line-width": [
           "interpolate",
@@ -5980,7 +5936,7 @@
         ]
       },
       "paint": {
-        "fill-color": "#78fdb9",
+        "fill-color": "#63bee6",
         "fill-opacity": 0.5
       }
     },
@@ -6013,7 +5969,7 @@
         ]
       },
       "paint": {
-        "line-color": "#8c696b",
+        "line-color": "#b1f457",
         "line-width": 2
       }
     },
@@ -6022,7 +5978,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -6064,7 +6020,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9f680f",
+        "line-color": "#e20693",
         "line-width": [
           "interpolate",
           [
@@ -6073,10 +6029,8 @@
           [
             "zoom"
           ],
-          14,
-          2.8,
-          16,
-          5.0,
+          17,
+          8.0,
           18,
           10.0
         ],
@@ -6133,7 +6087,7 @@
         ]
       },
       "paint": {
-        "line-color": "#2471f4",
+        "line-color": "#086706",
         "line-width": [
           "interpolate",
           [
@@ -6160,7 +6114,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 13,
+      "minzoom": 16,
       "filter": [
         "all",
         [
@@ -6202,7 +6156,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4f3fcf",
+        "line-color": "#dd7475",
         "line-width": [
           "interpolate",
           [
@@ -6211,10 +6165,8 @@
           [
             "zoom"
           ],
-          13,
-          2.0,
-          15,
-          6.0,
+          16,
+          8.67,
           18,
           15.0
         ],
@@ -6271,7 +6223,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7c0db5",
+        "line-color": "#f62c69",
         "line-width": [
           "interpolate",
           [
@@ -6342,7 +6294,7 @@
         ]
       },
       "paint": {
-        "line-color": "#449bf7",
+        "line-color": "#c26d7b",
         "line-width": [
           "interpolate",
           [
@@ -6371,7 +6323,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 13,
       "filter": [
         "all",
         [
@@ -6413,7 +6365,7 @@
         ]
       },
       "paint": {
-        "line-color": "#1d9278",
+        "line-color": "#a9033e",
         "line-width": [
           "interpolate",
           [
@@ -6422,8 +6374,8 @@
           [
             "zoom"
           ],
-          14,
-          4.93,
+          13,
+          2.87,
           15,
           6.0,
           18,
@@ -6440,7 +6392,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -6482,7 +6434,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4edd92",
+        "line-color": "#8b3bed",
         "line-width": [
           "interpolate",
           [
@@ -6491,8 +6443,8 @@
           [
             "zoom"
           ],
-          16,
-          8.67,
+          17,
+          12.33,
           18,
           15.0
         ],
@@ -6549,7 +6501,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4c3971",
+        "line-color": "#10d4b7",
         "line-width": [
           "interpolate",
           [
@@ -6618,7 +6570,7 @@
         ]
       },
       "paint": {
-        "line-color": "#2c641e",
+        "line-color": "#36e8e1",
         "line-width": [
           "interpolate",
           [
@@ -6687,7 +6639,7 @@
         ]
       },
       "paint": {
-        "line-color": "#667815",
+        "line-color": "#f6d797",
         "line-width": [
           "interpolate",
           [
@@ -6756,7 +6708,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9bf931",
+        "line-color": "#72b551",
         "line-width": [
           "interpolate",
           [
@@ -6827,7 +6779,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7f036e",
+        "line-color": "#218279",
         "line-width": [
           "interpolate",
           [
@@ -6856,7 +6808,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 12,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -6898,7 +6850,7 @@
         ]
       },
       "paint": {
-        "line-color": "#6bb1a0",
+        "line-color": "#dbfdbc",
         "line-width": [
           "interpolate",
           [
@@ -6907,8 +6859,8 @@
           [
             "zoom"
           ],
-          12,
-          3.07,
+          10,
+          2.2,
           13,
           3.5,
           15,
@@ -6927,7 +6879,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -6969,7 +6921,7 @@
         ]
       },
       "paint": {
-        "line-color": "#286c1b",
+        "line-color": "#ecada4",
         "line-width": [
           "interpolate",
           [
@@ -6978,8 +6930,10 @@
           [
             "zoom"
           ],
-          14,
-          7.5,
+          10,
+          2.5,
+          13,
+          4.0,
           15,
           10.0,
           18,
@@ -7038,7 +6992,7 @@
         ]
       },
       "paint": {
-        "line-color": "#3f1183",
+        "line-color": "#b1d0ee",
         "line-width": [
           "interpolate",
           [
@@ -7109,7 +7063,7 @@
         ]
       },
       "paint": {
-        "line-color": "#31e2a7",
+        "line-color": "#d0fee8",
         "line-width": [
           "interpolate",
           [
@@ -7136,7 +7090,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -7178,7 +7132,7 @@
         ]
       },
       "paint": {
-        "line-color": "#a5aaec",
+        "line-color": "#ade7f6",
         "line-width": [
           "interpolate",
           [
@@ -7187,10 +7141,8 @@
           [
             "zoom"
           ],
-          14,
-          0.8,
-          16,
-          3.0,
+          17,
+          5.0,
           18,
           7.0
         ]
@@ -7243,7 +7195,7 @@
         ]
       },
       "paint": {
-        "line-color": "#e0d1fc",
+        "line-color": "#ae73c9",
         "line-width": [
           "interpolate",
           [
@@ -7266,7 +7218,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 13,
+      "minzoom": 16,
       "filter": [
         "all",
         [
@@ -7308,7 +7260,7 @@
         ]
       },
       "paint": {
-        "line-color": "#f5dbde",
+        "line-color": "#cd88fb",
         "line-width": [
           "interpolate",
           [
@@ -7317,10 +7269,8 @@
           [
             "zoom"
           ],
-          13,
-          1.0,
-          15,
-          4.0,
+          16,
+          6.67,
           18,
           12.0
         ]
@@ -7373,7 +7323,7 @@
         ]
       },
       "paint": {
-        "line-color": "#89a3e0",
+        "line-color": "#eeb4aa",
         "line-width": [
           "interpolate",
           [
@@ -7440,7 +7390,7 @@
         ]
       },
       "paint": {
-        "line-color": "#f7ca98",
+        "line-color": "#63df58",
         "line-width": [
           "interpolate",
           [
@@ -7465,7 +7415,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 13,
       "filter": [
         "all",
         [
@@ -7507,7 +7457,7 @@
         ]
       },
       "paint": {
-        "line-color": "#c4b6da",
+        "line-color": "#c89094",
         "line-width": [
           "interpolate",
           [
@@ -7516,8 +7466,8 @@
           [
             "zoom"
           ],
-          14,
-          2.93,
+          13,
+          1.87,
           15,
           4.0,
           18,
@@ -7530,7 +7480,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -7572,7 +7522,7 @@
         ]
       },
       "paint": {
-        "line-color": "#b42d33",
+        "line-color": "#2cd57c",
         "line-width": [
           "interpolate",
           [
@@ -7581,8 +7531,8 @@
           [
             "zoom"
           ],
-          16,
-          6.67,
+          17,
+          9.33,
           18,
           12.0
         ]
@@ -7635,7 +7585,7 @@
         ]
       },
       "paint": {
-        "line-color": "#b6c8b6",
+        "line-color": "#35a839",
         "line-width": [
           "interpolate",
           [
@@ -7700,7 +7650,7 @@
         ]
       },
       "paint": {
-        "line-color": "#d0e751",
+        "line-color": "#cdddf2",
         "line-width": [
           "interpolate",
           [
@@ -7765,7 +7715,7 @@
         ]
       },
       "paint": {
-        "line-color": "#e4f1ec",
+        "line-color": "#790f3e",
         "line-width": [
           "interpolate",
           [
@@ -7830,7 +7780,7 @@
         ]
       },
       "paint": {
-        "line-color": "#8c94cb",
+        "line-color": "#82b4c7",
         "line-width": [
           "interpolate",
           [
@@ -7897,7 +7847,7 @@
         ]
       },
       "paint": {
-        "line-color": "#6c0bf9",
+        "line-color": "#2cd57c",
         "line-width": [
           "interpolate",
           [
@@ -7922,7 +7872,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 12,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -7964,7 +7914,7 @@
         ]
       },
       "paint": {
-        "line-color": "#cdaef4",
+        "line-color": "#35a839",
         "line-width": [
           "interpolate",
           [
@@ -7973,8 +7923,8 @@
           [
             "zoom"
           ],
-          12,
-          2.07,
+          10,
+          1.2,
           13,
           2.5,
           15,
@@ -7989,7 +7939,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -8031,7 +7981,7 @@
         ]
       },
       "paint": {
-        "line-color": "#e0a2db",
+        "line-color": "#d0fca7",
         "line-width": [
           "interpolate",
           [
@@ -8040,8 +7990,10 @@
           [
             "zoom"
           ],
-          14,
-          5.5,
+          10,
+          1.5,
+          13,
+          3.0,
           15,
           8.0,
           18,
@@ -8096,7 +8048,7 @@
         ]
       },
       "paint": {
-        "line-color": "#a8ad90",
+        "line-color": "#790f3e",
         "line-width": [
           "interpolate",
           [
@@ -8121,7 +8073,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -8187,7 +8139,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9f680f",
+        "line-color": "#e20693",
         "line-width": [
           "interpolate",
           [
@@ -8196,10 +8148,8 @@
           [
             "zoom"
           ],
-          14,
-          2.8,
-          16,
-          5.0,
+          17,
+          8.0,
           18,
           10.0
         ]
@@ -8276,7 +8226,7 @@
         ]
       },
       "paint": {
-        "line-color": "#2471f4",
+        "line-color": "#086706",
         "line-width": [
           "interpolate",
           [
@@ -8299,7 +8249,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 13,
+      "minzoom": 16,
       "filter": [
         "all",
         [
@@ -8365,7 +8315,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4f3fcf",
+        "line-color": "#dd7475",
         "line-width": [
           "interpolate",
           [
@@ -8374,10 +8324,8 @@
           [
             "zoom"
           ],
-          13,
-          2.0,
-          15,
-          6.0,
+          16,
+          8.67,
           18,
           15.0
         ]
@@ -8454,7 +8402,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7c0db5",
+        "line-color": "#f62c69",
         "line-width": [
           "interpolate",
           [
@@ -8545,7 +8493,7 @@
         ]
       },
       "paint": {
-        "line-color": "#449bf7",
+        "line-color": "#c26d7b",
         "line-width": [
           "interpolate",
           [
@@ -8570,7 +8518,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 13,
       "filter": [
         "all",
         [
@@ -8636,7 +8584,7 @@
         ]
       },
       "paint": {
-        "line-color": "#1d9278",
+        "line-color": "#a9033e",
         "line-width": [
           "interpolate",
           [
@@ -8645,8 +8593,8 @@
           [
             "zoom"
           ],
-          14,
-          4.93,
+          13,
+          2.87,
           15,
           6.0,
           18,
@@ -8659,7 +8607,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -8725,7 +8673,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4edd92",
+        "line-color": "#8b3bed",
         "line-width": [
           "interpolate",
           [
@@ -8734,8 +8682,8 @@
           [
             "zoom"
           ],
-          16,
-          8.67,
+          17,
+          12.33,
           18,
           15.0
         ]
@@ -8812,7 +8760,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4c3971",
+        "line-color": "#10d4b7",
         "line-width": [
           "interpolate",
           [
@@ -8901,7 +8849,7 @@
         ]
       },
       "paint": {
-        "line-color": "#2c641e",
+        "line-color": "#36e8e1",
         "line-width": [
           "interpolate",
           [
@@ -8990,7 +8938,7 @@
         ]
       },
       "paint": {
-        "line-color": "#667815",
+        "line-color": "#f6d797",
         "line-width": [
           "interpolate",
           [
@@ -9079,7 +9027,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9bf931",
+        "line-color": "#72b551",
         "line-width": [
           "interpolate",
           [
@@ -9170,7 +9118,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7f036e",
+        "line-color": "#218279",
         "line-width": [
           "interpolate",
           [
@@ -9195,7 +9143,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 12,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -9261,7 +9209,7 @@
         ]
       },
       "paint": {
-        "line-color": "#6bb1a0",
+        "line-color": "#dbfdbc",
         "line-width": [
           "interpolate",
           [
@@ -9270,8 +9218,8 @@
           [
             "zoom"
           ],
-          12,
-          3.07,
+          10,
+          2.2,
           13,
           3.5,
           15,
@@ -9286,7 +9234,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -9352,7 +9300,7 @@
         ]
       },
       "paint": {
-        "line-color": "#286c1b",
+        "line-color": "#ecada4",
         "line-width": [
           "interpolate",
           [
@@ -9361,8 +9309,10 @@
           [
             "zoom"
           ],
-          14,
-          7.5,
+          10,
+          2.5,
+          13,
+          4.0,
           15,
           10.0,
           18,
@@ -9441,7 +9391,7 @@
         ]
       },
       "paint": {
-        "line-color": "#3f1183",
+        "line-color": "#b1d0ee",
         "line-width": [
           "interpolate",
           [
@@ -9532,7 +9482,7 @@
         ]
       },
       "paint": {
-        "line-color": "#910013",
+        "line-color": "#e11785",
         "line-width": [
           "interpolate",
           [
@@ -9552,7 +9502,7 @@
           3,
           2
         ],
-        "line-opacity": 0.76
+        "line-opacity": 0.56
       }
     },
     {
@@ -9560,7 +9510,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -9626,7 +9576,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4b56da",
+        "line-color": "#5bcfec",
         "line-width": [
           "interpolate",
           [
@@ -9635,14 +9585,12 @@
           [
             "zoom"
           ],
-          14,
-          0.8,
-          16,
-          3.0,
+          17,
+          5.0,
           18,
           7.0
         ],
-        "line-opacity": 0.73
+        "line-opacity": 0.82
       }
     },
     {
@@ -9716,7 +9664,7 @@
         ]
       },
       "paint": {
-        "line-color": "#c0a3fa",
+        "line-color": "#80ecb8",
         "line-width": [
           "interpolate",
           [
@@ -9732,7 +9680,7 @@
           18,
           9.0
         ],
-        "line-opacity": 0.51
+        "line-opacity": 0.16
       }
     },
     {
@@ -9740,7 +9688,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 13,
+      "minzoom": 16,
       "filter": [
         "all",
         [
@@ -9806,7 +9754,7 @@
         ]
       },
       "paint": {
-        "line-color": "#ebb7bd",
+        "line-color": "#9b12f7",
         "line-width": [
           "interpolate",
           [
@@ -9815,14 +9763,12 @@
           [
             "zoom"
           ],
-          13,
-          1.0,
-          15,
-          4.0,
+          16,
+          6.67,
           18,
           12.0
         ],
-        "line-opacity": 0.97
+        "line-opacity": 0.29
       }
     },
     {
@@ -9896,7 +9842,7 @@
         ]
       },
       "paint": {
-        "line-color": "#1347c1",
+        "line-color": "#de6a54",
         "line-width": [
           "interpolate",
           [
@@ -9914,7 +9860,7 @@
           18,
           14.0
         ],
-        "line-opacity": 0.32
+        "line-opacity": 0.95
       }
     },
     {
@@ -9988,7 +9934,7 @@
         ]
       },
       "paint": {
-        "line-color": "#ef9531",
+        "line-color": "#e0dfca",
         "line-width": [
           "interpolate",
           [
@@ -10006,7 +9952,7 @@
           18,
           14.0
         ],
-        "line-opacity": 0.42
+        "line-opacity": 0.75
       }
     },
     {
@@ -10014,7 +9960,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 13,
       "filter": [
         "all",
         [
@@ -10080,7 +10026,7 @@
         ]
       },
       "paint": {
-        "line-color": "#896db5",
+        "line-color": "#922229",
         "line-width": [
           "interpolate",
           [
@@ -10089,14 +10035,14 @@
           [
             "zoom"
           ],
-          14,
-          2.93,
+          13,
+          1.87,
           15,
           4.0,
           18,
           12.0
         ],
-        "line-opacity": 0.67
+        "line-opacity": 0.49
       }
     },
     {
@@ -10104,7 +10050,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -10170,7 +10116,7 @@
         ]
       },
       "paint": {
-        "line-color": "#b9a4cb",
+        "line-color": "#26a31f",
         "line-width": [
           "interpolate",
           [
@@ -10179,12 +10125,12 @@
           [
             "zoom"
           ],
-          16,
-          6.67,
+          17,
+          9.33,
           18,
           12.0
         ],
-        "line-opacity": 0.7
+        "line-opacity": 0.38
       }
     },
     {
@@ -10258,7 +10204,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7d2cfc",
+        "line-color": "#ca37a0",
         "line-width": [
           "interpolate",
           [
@@ -10274,7 +10220,7 @@
           18,
           12.0
         ],
-        "line-opacity": 0.65
+        "line-opacity": 0.4
       }
     },
     {
@@ -10348,7 +10294,7 @@
         ]
       },
       "paint": {
-        "line-color": "#37ed6a",
+        "line-color": "#9bbbe6",
         "line-width": [
           "interpolate",
           [
@@ -10364,7 +10310,7 @@
           18,
           12.0
         ],
-        "line-opacity": 0.85
+        "line-opacity": 0.65
       }
     },
     {
@@ -10438,7 +10384,7 @@
         ]
       },
       "paint": {
-        "line-color": "#cae3da",
+        "line-color": "#c2d61f",
         "line-width": [
           "interpolate",
           [
@@ -10454,7 +10400,7 @@
           18,
           12.0
         ],
-        "line-opacity": 0.51
+        "line-opacity": 0.45
       }
     },
     {
@@ -10528,7 +10474,7 @@
         ]
       },
       "paint": {
-        "line-color": "#192897",
+        "line-color": "#06688f",
         "line-width": [
           "interpolate",
           [
@@ -10546,7 +10492,7 @@
           18,
           16.0
         ],
-        "line-opacity": 0.17
+        "line-opacity": 0.62
       }
     },
     {
@@ -10620,7 +10566,7 @@
         ]
       },
       "paint": {
-        "line-color": "#ceeb18",
+        "line-color": "#c3ea37",
         "line-width": [
           "interpolate",
           [
@@ -10638,7 +10584,7 @@
           18,
           18.0
         ],
-        "line-opacity": 0.82
+        "line-opacity": 0.56
       }
     },
     {
@@ -10646,7 +10592,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 12,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -10712,7 +10658,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9b5dea",
+        "line-color": "#048766",
         "line-width": [
           "interpolate",
           [
@@ -10721,8 +10667,8 @@
           [
             "zoom"
           ],
-          12,
-          2.07,
+          10,
+          1.2,
           13,
           2.5,
           15,
@@ -10730,7 +10676,7 @@
           18,
           20.0
         ],
-        "line-opacity": 0.4
+        "line-opacity": 0.6
       }
     },
     {
@@ -10738,7 +10684,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -10804,7 +10750,7 @@
         ]
       },
       "paint": {
-        "line-color": "#c146b7",
+        "line-color": "#a1f94f",
         "line-width": [
           "interpolate",
           [
@@ -10813,14 +10759,16 @@
           [
             "zoom"
           ],
-          14,
-          5.5,
+          10,
+          1.5,
+          13,
+          3.0,
           15,
           8.0,
           18,
           22.0
         ],
-        "line-opacity": 0.34
+        "line-opacity": 0.2
       }
     },
     {
@@ -10894,7 +10842,7 @@
         ]
       },
       "paint": {
-        "line-color": "#525b22",
+        "line-color": "#68bb26",
         "line-width": [
           "interpolate",
           [
@@ -10912,7 +10860,7 @@
           18,
           22.0
         ],
-        "line-opacity": 0.28
+        "line-opacity": 0.81
       }
     },
     {
@@ -10949,7 +10897,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7f1603",
+        "line-color": "#ae74a2",
         "line-width": [
           "interpolate",
           [
@@ -10974,7 +10922,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -11037,7 +10985,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11046,10 +10994,8 @@
           [
             "zoom"
           ],
-          14,
-          4.0,
-          16,
-          6.2,
+          17,
+          9.8,
           18,
           11.8
         ]
@@ -11123,7 +11069,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11146,7 +11092,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 13,
+      "minzoom": 16,
       "filter": [
         "all",
         [
@@ -11209,7 +11155,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11218,10 +11164,8 @@
           [
             "zoom"
           ],
-          13,
-          2.6,
-          15,
-          7.2,
+          16,
+          9.87,
           18,
           16.8
         ]
@@ -11295,7 +11239,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11383,7 +11327,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11408,7 +11352,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 13,
       "filter": [
         "all",
         [
@@ -11471,7 +11415,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11480,8 +11424,8 @@
           [
             "zoom"
           ],
-          14,
-          6.13,
+          13,
+          3.47,
           15,
           7.2,
           18,
@@ -11494,7 +11438,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -11557,7 +11501,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11566,8 +11510,8 @@
           [
             "zoom"
           ],
-          16,
-          9.87,
+          17,
+          14.13,
           18,
           16.8
         ]
@@ -11641,7 +11585,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11727,7 +11671,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11813,7 +11757,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11899,7 +11843,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -11987,7 +11931,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -12012,7 +11956,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 12,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -12075,7 +12019,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -12084,8 +12028,8 @@
           [
             "zoom"
           ],
-          12,
-          3.67,
+          10,
+          2.8,
           13,
           4.1,
           15,
@@ -12100,7 +12044,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -12163,7 +12107,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -12172,8 +12116,10 @@
           [
             "zoom"
           ],
-          14,
-          8.7,
+          10,
+          3.1,
+          13,
+          4.6,
           15,
           11.2,
           18,
@@ -12249,7 +12195,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9780c7",
+        "line-color": "#1c95b0",
         "line-width": [
           "interpolate",
           [
@@ -12337,7 +12283,7 @@
         ]
       },
       "paint": {
-        "line-color": "#910013",
+        "line-color": "#e11785",
         "line-width": [
           "interpolate",
           [
@@ -12357,7 +12303,7 @@
           3,
           2
         ],
-        "line-opacity": 0.76
+        "line-opacity": 0.56
       }
     },
     {
@@ -12365,7 +12311,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -12428,7 +12374,7 @@
         ]
       },
       "paint": {
-        "line-color": "#4b56da",
+        "line-color": "#5bcfec",
         "line-width": [
           "interpolate",
           [
@@ -12437,14 +12383,12 @@
           [
             "zoom"
           ],
-          14,
-          0.8,
-          16,
-          3.0,
+          17,
+          5.0,
           18,
           7.0
         ],
-        "line-opacity": 0.73
+        "line-opacity": 0.82
       }
     },
     {
@@ -12515,7 +12459,7 @@
         ]
       },
       "paint": {
-        "line-color": "#c0a3fa",
+        "line-color": "#80ecb8",
         "line-width": [
           "interpolate",
           [
@@ -12531,7 +12475,7 @@
           18,
           9.0
         ],
-        "line-opacity": 0.51
+        "line-opacity": 0.16
       }
     },
     {
@@ -12539,7 +12483,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 13,
+      "minzoom": 16,
       "filter": [
         "all",
         [
@@ -12602,7 +12546,7 @@
         ]
       },
       "paint": {
-        "line-color": "#ebb7bd",
+        "line-color": "#9b12f7",
         "line-width": [
           "interpolate",
           [
@@ -12611,14 +12555,12 @@
           [
             "zoom"
           ],
-          13,
-          1.0,
-          15,
-          4.0,
+          16,
+          6.67,
           18,
           12.0
         ],
-        "line-opacity": 0.97
+        "line-opacity": 0.29
       }
     },
     {
@@ -12689,7 +12631,7 @@
         ]
       },
       "paint": {
-        "line-color": "#1347c1",
+        "line-color": "#de6a54",
         "line-width": [
           "interpolate",
           [
@@ -12707,7 +12649,7 @@
           18,
           14.0
         ],
-        "line-opacity": 0.32
+        "line-opacity": 0.95
       }
     },
     {
@@ -12778,7 +12720,7 @@
         ]
       },
       "paint": {
-        "line-color": "#ef9531",
+        "line-color": "#e0dfca",
         "line-width": [
           "interpolate",
           [
@@ -12796,7 +12738,7 @@
           18,
           14.0
         ],
-        "line-opacity": 0.42
+        "line-opacity": 0.75
       }
     },
     {
@@ -12804,7 +12746,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 13,
       "filter": [
         "all",
         [
@@ -12867,7 +12809,7 @@
         ]
       },
       "paint": {
-        "line-color": "#896db5",
+        "line-color": "#922229",
         "line-width": [
           "interpolate",
           [
@@ -12876,14 +12818,14 @@
           [
             "zoom"
           ],
-          14,
-          2.93,
+          13,
+          1.87,
           15,
           4.0,
           18,
           12.0
         ],
-        "line-opacity": 0.67
+        "line-opacity": 0.49
       }
     },
     {
@@ -12891,7 +12833,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "all",
         [
@@ -12954,7 +12896,7 @@
         ]
       },
       "paint": {
-        "line-color": "#b9a4cb",
+        "line-color": "#26a31f",
         "line-width": [
           "interpolate",
           [
@@ -12963,12 +12905,12 @@
           [
             "zoom"
           ],
-          16,
-          6.67,
+          17,
+          9.33,
           18,
           12.0
         ],
-        "line-opacity": 0.7
+        "line-opacity": 0.38
       }
     },
     {
@@ -13039,7 +12981,7 @@
         ]
       },
       "paint": {
-        "line-color": "#7d2cfc",
+        "line-color": "#ca37a0",
         "line-width": [
           "interpolate",
           [
@@ -13055,7 +12997,7 @@
           18,
           12.0
         ],
-        "line-opacity": 0.65
+        "line-opacity": 0.4
       }
     },
     {
@@ -13126,7 +13068,7 @@
         ]
       },
       "paint": {
-        "line-color": "#37ed6a",
+        "line-color": "#9bbbe6",
         "line-width": [
           "interpolate",
           [
@@ -13142,7 +13084,7 @@
           18,
           12.0
         ],
-        "line-opacity": 0.85
+        "line-opacity": 0.65
       }
     },
     {
@@ -13213,7 +13155,7 @@
         ]
       },
       "paint": {
-        "line-color": "#cae3da",
+        "line-color": "#c2d61f",
         "line-width": [
           "interpolate",
           [
@@ -13229,7 +13171,7 @@
           18,
           12.0
         ],
-        "line-opacity": 0.51
+        "line-opacity": 0.45
       }
     },
     {
@@ -13300,7 +13242,7 @@
         ]
       },
       "paint": {
-        "line-color": "#192897",
+        "line-color": "#06688f",
         "line-width": [
           "interpolate",
           [
@@ -13318,7 +13260,7 @@
           18,
           16.0
         ],
-        "line-opacity": 0.17
+        "line-opacity": 0.62
       }
     },
     {
@@ -13389,7 +13331,7 @@
         ]
       },
       "paint": {
-        "line-color": "#ceeb18",
+        "line-color": "#c3ea37",
         "line-width": [
           "interpolate",
           [
@@ -13407,7 +13349,7 @@
           18,
           18.0
         ],
-        "line-opacity": 0.82
+        "line-opacity": 0.56
       }
     },
     {
@@ -13415,7 +13357,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 12,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -13478,7 +13420,7 @@
         ]
       },
       "paint": {
-        "line-color": "#9b5dea",
+        "line-color": "#048766",
         "line-width": [
           "interpolate",
           [
@@ -13487,8 +13429,8 @@
           [
             "zoom"
           ],
-          12,
-          2.07,
+          10,
+          1.2,
           13,
           2.5,
           15,
@@ -13496,7 +13438,7 @@
           18,
           20.0
         ],
-        "line-opacity": 0.4
+        "line-opacity": 0.6
       }
     },
     {
@@ -13504,7 +13446,7 @@
       "type": "line",
       "source": "roads",
       "source-layer": "roads",
-      "minzoom": 14,
+      "minzoom": 10,
       "filter": [
         "all",
         [
@@ -13567,7 +13509,7 @@
         ]
       },
       "paint": {
-        "line-color": "#c146b7",
+        "line-color": "#a1f94f",
         "line-width": [
           "interpolate",
           [
@@ -13576,14 +13518,16 @@
           [
             "zoom"
           ],
-          14,
-          5.5,
+          10,
+          1.5,
+          13,
+          3.0,
           15,
           8.0,
           18,
           22.0
         ],
-        "line-opacity": 0.34
+        "line-opacity": 0.2
       }
     },
     {
@@ -13654,7 +13598,7 @@
         ]
       },
       "paint": {
-        "line-color": "#525b22",
+        "line-color": "#68bb26",
         "line-width": [
           "interpolate",
           [
@@ -13672,7 +13616,7 @@
           18,
           22.0
         ],
-        "line-opacity": 0.28
+        "line-opacity": 0.81
       }
     },
     {
@@ -13694,7 +13638,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#35398c",
+        "line-color": "#999",
         "line-width": [
           "interpolate",
           [
@@ -13729,7 +13673,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#1068c2",
+        "line-color": "#beb6c5",
         "line-width": [
           "interpolate",
           [
@@ -13764,7 +13708,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#431aeb",
+        "line-color": "#8861bf",
         "line-opacity": 0.4,
         "line-width": [
           "interpolate",
@@ -13952,8 +13896,8 @@
               ]
             ]
           ],
-          "#1cf6ae",
-          "#c37f44"
+          "#c14f2b",
+          "#7dc77f"
         ],
         "line-width": [
           "interpolate",
@@ -14186,8 +14130,8 @@
               ]
             ]
           ],
-          "#1cf6ae",
-          "#c37f44"
+          "#c14f2b",
+          "#7dc77f"
         ],
         "line-width": [
           "interpolate",
@@ -14437,8 +14381,8 @@
               ]
             ]
           ],
-          "#1cf6ae",
-          "#c37f44"
+          "#c14f2b",
+          "#7dc77f"
         ],
         "line-width": [
           "interpolate",
@@ -14513,7 +14457,7 @@
         "line-join": "round"
       },
       "paint": {
-        "line-color": "#25cb46",
+        "line-color": "#0c7eaf",
         "line-opacity": 0.4,
         "line-width": [
           "interpolate",
@@ -14701,8 +14645,8 @@
               ]
             ]
           ],
-          "#1cf6ae",
-          "#8e1eeb"
+          "#c14f2b",
+          "#49874d"
         ],
         "line-width": [
           "interpolate",
@@ -14935,8 +14879,8 @@
               ]
             ]
           ],
-          "#1cf6ae",
-          "#8e1eeb"
+          "#c14f2b",
+          "#49874d"
         ],
         "line-width": [
           "interpolate",
@@ -15186,8 +15130,8 @@
               ]
             ]
           ],
-          "#1cf6ae",
-          "#8e1eeb"
+          "#c14f2b",
+          "#49874d"
         ],
         "line-width": [
           "interpolate",
@@ -15258,7 +15202,7 @@
         "steps"
       ],
       "paint": {
-        "line-color": "#46ed1d",
+        "line-color": "#bc247a",
         "line-width": [
           "interpolate",
           [
@@ -15285,7 +15229,7 @@
       "source-layer": "cycleway",
       "minzoom": 16,
       "paint": {
-        "line-color": "#334cba",
+        "line-color": "#352e23",
         "line-width": [
           "interpolate",
           [
@@ -15310,9 +15254,9 @@
       "type": "line",
       "source": "boundaries",
       "source-layer": "boundaries",
-      "minzoom": 12,
+      "minzoom": 13,
       "paint": {
-        "line-color": "#3f030f",
+        "line-color": "#4d6428",
         "line-width": 1,
         "line-dasharray": [
           5,
@@ -15346,295 +15290,9 @@
         ]
       ],
       "paint": {
-        "line-color": "#b3e0eb",
+        "line-color": "#752b68",
         "line-width": 1.5,
         "line-opacity": 0.8
-      }
-    },
-    {
-      "id": "buildings-3d",
-      "type": "fill-extrusion",
-      "source": "buildings",
-      "source-layer": "buildings",
-      "minzoom": 14,
-      "layout": {
-        "visibility": "none"
-      },
-      "filter": [
-        "all",
-        [
-          "==",
-          [
-            "get",
-            "lod"
-          ],
-          "detail"
-        ],
-        [
-          "!=",
-          [
-            "get",
-            "covered_by_parts"
-          ],
-          "yes"
-        ]
-      ],
-      "paint": {
-        "fill-extrusion-color": [
-          "case",
-          [
-            "==",
-            [
-              "get",
-              "building"
-            ],
-            "roof"
-          ],
-          "#ba4877",
-          [
-            "match",
-            [
-              "get",
-              "building:material"
-            ],
-            "bluestone",
-            "#d6a620",
-            "brick",
-            "#63f7b6",
-            "cement_block",
-            "#f12308",
-            "concrete",
-            "#2d24f6",
-            "glass",
-            "#1e07bb",
-            "limestone",
-            "#378cc8",
-            "metal",
-            "#940e4b",
-            "plaster",
-            "#b9d078",
-            "sandstone",
-            "#f6e2a7",
-            "stone",
-            "#176f2a",
-            "wood",
-            "#ef9e8d",
-            "#cb8842"
-          ]
-        ],
-        "fill-extrusion-base": [
-          "case",
-          [
-            "all",
-            [
-              "==",
-              [
-                "get",
-                "building"
-              ],
-              "roof"
-            ],
-            [
-              "!",
-              [
-                "any",
-                [
-                  "has",
-                  "height"
-                ],
-                [
-                  "has",
-                  "min_height"
-                ],
-                [
-                  "has",
-                  "building:levels"
-                ],
-                [
-                  "has",
-                  "building:min_level"
-                ]
-              ]
-            ]
-          ],
-          7.2,
-          [
-            "case",
-            [
-              "has",
-              "min_height"
-            ],
-            [
-              "to-number",
-              [
-                "get",
-                "min_height"
-              ],
-              0
-            ],
-            [
-              "has",
-              "building:min_level"
-            ],
-            [
-              "*",
-              [
-                "to-number",
-                [
-                  "get",
-                  "building:min_level"
-                ],
-                0
-              ],
-              3
-            ],
-            0
-          ]
-        ],
-        "fill-extrusion-height": [
-          "case",
-          [
-            "all",
-            [
-              "==",
-              [
-                "get",
-                "building"
-              ],
-              "roof"
-            ],
-            [
-              "!",
-              [
-                "any",
-                [
-                  "has",
-                  "height"
-                ],
-                [
-                  "has",
-                  "min_height"
-                ],
-                [
-                  "has",
-                  "building:levels"
-                ],
-                [
-                  "has",
-                  "building:min_level"
-                ]
-              ]
-            ]
-          ],
-          7.5,
-          [
-            "max",
-            [
-              "case",
-              [
-                "has",
-                "height"
-              ],
-              [
-                "to-number",
-                [
-                  "get",
-                  "height"
-                ],
-                6
-              ],
-              [
-                "has",
-                "building:levels"
-              ],
-              [
-                "*",
-                [
-                  "to-number",
-                  [
-                    "get",
-                    "building:levels"
-                  ],
-                  2
-                ],
-                3
-              ],
-              [
-                "+",
-                [
-                  "case",
-                  [
-                    "has",
-                    "min_height"
-                  ],
-                  [
-                    "to-number",
-                    [
-                      "get",
-                      "min_height"
-                    ],
-                    0
-                  ],
-                  [
-                    "has",
-                    "building:min_level"
-                  ],
-                  [
-                    "*",
-                    [
-                      "to-number",
-                      [
-                        "get",
-                        "building:min_level"
-                      ],
-                      0
-                    ],
-                    3
-                  ],
-                  0
-                ],
-                7.5
-              ]
-            ],
-            [
-              "+",
-              [
-                "case",
-                [
-                  "has",
-                  "min_height"
-                ],
-                [
-                  "to-number",
-                  [
-                    "get",
-                    "min_height"
-                  ],
-                  0
-                ],
-                [
-                  "has",
-                  "building:min_level"
-                ],
-                [
-                  "*",
-                  [
-                    "to-number",
-                    [
-                      "get",
-                      "building:min_level"
-                    ],
-                    0
-                  ],
-                  3
-                ],
-                0
-              ],
-              1
-            ]
-          ]
-        ],
-        "fill-extrusion-opacity": 0.75
       }
     },
     {
@@ -15795,8 +15453,8 @@
         "text-allow-overlap": false
       },
       "paint": {
-        "text-color": "#78fc7f",
-        "text-halo-color": "rgba(159,254,140,0.8)",
+        "text-color": "#9892df",
+        "text-halo-color": "rgba(112,95,214,0.1)",
         "text-halo-width": 1.2
       }
     },
@@ -15805,7 +15463,7 @@
       "type": "symbol",
       "source": "public_transport",
       "source-layer": "public_transport",
-      "minzoom": 10,
+      "minzoom": 17,
       "layout": {
         "text-field": [
           "get",
@@ -15825,9 +15483,9 @@
             "get",
             "colour:text"
           ],
-          "#5ae5a3"
+          "#b2db25"
         ],
-        "text-halo-color": "rgba(232,101,238,0.57)",
+        "text-halo-color": "rgba(85,250,29,0.88)",
         "text-halo-width": 1.5
       }
     },
@@ -15869,8 +15527,8 @@
         "text-max-angle": 30
       },
       "paint": {
-        "text-color": "#775b20",
-        "text-halo-color": "rgba(22,97,36,0.33)",
+        "text-color": "#4fd54a",
+        "text-halo-color": "rgba(148,9,181,0.63)",
         "text-halo-width": 1.5
       }
     },
@@ -15927,9 +15585,9 @@
         "text-ignore-placement": true
       },
       "paint": {
-        "text-color": "#dd5c88",
+        "text-color": "#a7b3cc",
         "text-opacity": 0.7,
-        "text-halo-color": "rgba(71,225,232,0.21)",
+        "text-halo-color": "rgba(11,165,75,0.55)",
         "text-halo-width": 1
       }
     },
@@ -15986,9 +15644,9 @@
         "text-ignore-placement": true
       },
       "paint": {
-        "text-color": "#4ebe92",
+        "text-color": "#893610",
         "text-opacity": 0.95,
-        "text-halo-color": "#334cba",
+        "text-halo-color": "#352e23",
         "text-halo-width": 1.5
       }
     },
@@ -15997,7 +15655,7 @@
       "type": "symbol",
       "source": "leisure",
       "source-layer": "leisure",
-      "minzoom": 14,
+      "minzoom": 15,
       "filter": [
         "all",
         [
@@ -16075,38 +15733,6 @@
           [
             "zoom"
           ],
-          14,
-          [
-            "*",
-            [
-              "case",
-              [
-                "has",
-                "pitch_length"
-              ],
-              [
-                "get",
-                "pitch_length"
-              ],
-              [
-                "match",
-                [
-                  "get",
-                  "sport_render"
-                ],
-                "basketball",
-                45,
-                "boules",
-                154,
-                "soccer",
-                92,
-                "tennis",
-                103,
-                171
-              ]
-            ],
-            0.001525
-          ],
           15,
           [
             "*",
@@ -16127,17 +15753,49 @@
                   "sport_render"
                 ],
                 "basketball",
-                45,
+                162,
                 "boules",
-                154,
+                137,
                 "soccer",
-                92,
+                43,
                 "tennis",
-                103,
-                171
+                106,
+                134
               ]
             ],
-            0.003053
+            0.00305
+          ],
+          16,
+          [
+            "*",
+            [
+              "case",
+              [
+                "has",
+                "pitch_length"
+              ],
+              [
+                "get",
+                "pitch_length"
+              ],
+              [
+                "match",
+                [
+                  "get",
+                  "sport_render"
+                ],
+                "basketball",
+                162,
+                "boules",
+                137,
+                "soccer",
+                43,
+                "tennis",
+                106,
+                134
+              ]
+            ],
+            0.006105
           ]
         ],
         "icon-allow-overlap": true,
@@ -16153,9 +15811,9 @@
           [
             "zoom"
           ],
-          14,
-          0.7,
           15,
+          0.7,
+          16,
           0.95
         ]
       }
@@ -16180,8 +15838,8 @@
           18,
           4
         ],
-        "circle-color": "#ac6138",
-        "circle-stroke-color": "#cf2588",
+        "circle-color": "#55f67f",
+        "circle-stroke-color": "#1da205",
         "circle-stroke-width": 0.8,
         "circle-opacity": 0.85
       }
@@ -16191,7 +15849,7 @@
       "type": "symbol",
       "source": "poi",
       "source-layer": "poi",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "any",
         [
@@ -16356,7 +16014,7 @@
           [
             "zoom"
           ],
-          16,
+          17,
           0.7,
           18,
           1.0
@@ -16420,8 +16078,8 @@
       },
       "paint": {
         "icon-opacity": 0.9,
-        "text-color": "#ac6138",
-        "text-halo-color": "rgba(187,55,209,0.15)",
+        "text-color": "#55f67f",
+        "text-halo-color": "rgba(242,122,48,0.16)",
         "text-halo-width": 1.2
       }
     },
@@ -16430,7 +16088,7 @@
       "type": "symbol",
       "source": "leisure",
       "source-layer": "leisure",
-      "minzoom": 16,
+      "minzoom": 17,
       "filter": [
         "!=",
         [
@@ -16521,7 +16179,7 @@
           [
             "zoom"
           ],
-          16,
+          17,
           0.7,
           18,
           1.0
@@ -16553,8 +16211,8 @@
       },
       "paint": {
         "icon-opacity": 0.9,
-        "text-color": "#ac6138",
-        "text-halo-color": "rgba(187,55,209,0.15)",
+        "text-color": "#55f67f",
+        "text-halo-color": "rgba(242,122,48,0.16)",
         "text-halo-width": 1.2
       }
     },

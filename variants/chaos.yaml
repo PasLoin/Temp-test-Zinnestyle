@@ -1,779 +1,768 @@
 variant:
-  label: Chaos · 1798391897
+  label: Chaos · 1798493119
 map:
-  background: '#92e961'
-  font: '#9423c5'
+  background: '#b12412'
+  font: '#2e503c'
   center:
-  - 4.39872
-  - 50.77212
-  zoom: 12.36
+  - 4.4399
+  - 50.8465
+  zoom: 12.0
 palette:
   water:
-    tunnel_core: '#b9316c'
+    tunnel_core: '#7ed697'
   buildings:
-    roof: '#38102e'
+    roof: '#93d6c0'
   leisure:
-    outline: '#00105d'
+    outline: '#1d9f41'
   roads:
-    bridge_casing: '#7cee30'
-    busway_center: '#460098'
-    tunnel_area: '#cb8a03'
-    tunnel_area_outline: '#6bf38c'
-    bridge_area: '#de93e1'
-    bridge_area_outline: '#b9fda4'
-    label: '#204cf1'
-    label_halo: rgba(54,223,50,0.02)
-    oneway: '#c33d77'
-    oneway_halo: rgba(123,47,156,0.9)
+    bridge_casing: '#8b32ae'
+    busway_center: '#776ae1'
+    tunnel_area: '#28388a'
+    tunnel_area_outline: '#fe5530'
+    bridge_area: '#0b37d2'
+    bridge_area_outline: '#b7c579'
+    label: '#ad19ac'
+    label_halo: rgba(250,9,57,0.67)
+    oneway: '#9191ce'
+    oneway_halo: rgba(21,221,219,0.54)
   pedestrian:
-    no_access: '#939900'
+    no_access: '#4f0658'
   cycleway:
-    oneway: '#e79db0'
+    oneway: '#3ae24e'
   railway:
-    bridge_casing: '#a2a2a9'
+    bridge_casing: '#4df674'
   public_transport:
-    casing: '#655f2b'
-    label: '#637804'
-    label_halo: rgba(152,34,65,0.7)
+    casing: '#392600'
+    label: '#aaf936'
+    label_halo: rgba(84,139,113,0.05)
   addresses:
-    halo: rgba(40,116,211,0.13)
+    halo: rgba(194,171,168,0.81)
   poi:
-    stroke: '#1c264d'
-    label_halo: rgba(125,103,37,0.1)
+    stroke: '#fe7301'
+    label_halo: rgba(36,156,174,0.91)
 patterns:
   grave_yard_christian:
     size: 9
     replace:
-      '#88b78e': '#4eda77'
+      '#88b78e': '#2fabb5'
   grave_yard_generic:
-    size: 61
+    size: 33
     replace:
-      '#88b78e': '#ef7a83'
+      '#88b78e': '#363b6c'
   grave_yard_jewish:
-    size: 27
+    size: 42
     replace:
-      '#88b78e': '#2946bf'
+      '#88b78e': '#924065'
   grave_yard_muslim:
-    size: 36
+    size: 9
     replace:
-      '#88b78e': '#fad0de'
+      '#88b78e': '#484ba0'
   green-hatch:
-    size: 22
+    size: 58
     replace:
-      '#bd4a72': '#1f7813'
+      '#bd4a72': '#82a48b'
   military-hatch:
-    size: 26
+    size: 34
     replace:
-      '#bd4a72': '#7ff104'
+      '#bd4a72': '#3de0a4'
   chaos-1:
-    file: assets/icons/toilets-unisex.svg
-    size: 44
+    file: assets/icons/courthouse.svg
+    size: 45
   chaos-2:
-    file: assets/icons/artwork-mosaic.svg
-    size: 36
+    file: assets/icons/door_sliding.svg
+    size: 33
   chaos-3:
-    file: assets/icons/butcher.svg
-    size: 19
-  chaos-4:
-    file: assets/icons/emergency_ward_entrance.svg
-    size: 17
+    file: assets/icons/hackerspace.svg
+    size: 28
     replace:
-      '#000': '#4f0166'
+      '#000': '#fd21fa'
+  chaos-4:
+    file: assets/icons/vending_condoms.svg
+    size: 26
 layers:
   addresses:
-    color: '#1605dc'
-    opacity: 0.25
+    color: '#c47294'
+    opacity: 0.47
     visible: true
     appear_at: 17
     labels_at: 17
   boundaries:
-    color: '#b91dc3'
-    opacity: 0.74
-    visible: true
-    appear_at: 14
-    labels_at: 18
-  buildings:
-    color: '#9f3176'
-    opacity: 0.3
-    visible: true
-    appear_at: 15
-    labels_at: 15
-    border_color: '#073d4c'
-    extrusion_3d: true
-    osm_colour: false
-    materials:
-      bluestone: '#7f57b7'
-      brick: '#ae8723'
-      cement_block: '#a41b68'
-      concrete: '#0f50a8'
-      glass: '#88157b'
-      limestone: '#124d92'
-      metal: '#9e14ea'
-      plaster: '#ba5dae'
-      sandstone: '#b242ab'
-      stone: '#6414d4'
-      wood: '#e735bb'
-  cycleway:
-    color: '#fbe894'
-    opacity: 0.9
-    visible: true
-    appear_at: 13
-    labels_at: 16
-  green:
-    color: '#f7b0a7'
-    opacity: 0.82
-    visible: true
-    appear_at: 10
-    labels_at: 18
-    subtypes:
-      flowerbed:
-        color: '#ce2ead'
-        opacity: 0.63
-        color_private: '#e50234'
-      forest:
-        color: '#fe9cf3'
-        opacity: 0.76
-        color_private: '#1ea453'
-        tunnel_color: '#828e97'
-      garden:
-        color: '#556ba9'
-        opacity: 0.36
-        color_private: '#9b66b3'
-        pattern_private: null
-      grass:
-        color: '#c0d00d'
-        opacity: 0.98
-        color_private: '#8ec358'
-        pattern_private: chaos-4
-      grassland:
-        color: '#fbe7ba'
-        opacity: 0.27
-        color_private: '#e0cab9'
-        tunnel_color: '#8a9696'
-        pattern_private: grave_yard_christian
-      heath:
-        color: '#1c89e1'
-        opacity: 0.24
-        color_private: '#ae05fa'
-      meadow:
-        color: '#7d1ddf'
-        opacity: 0.44
-        color_private: '#e915bf'
-        outline_color: '#bf8845'
-      park:
-        color: '#3da516'
-        opacity: 0.74
-        color_private: '#72ea76'
-        pattern_private: chaos-1
-      scrub:
-        color: '#cfbed2'
-        opacity: 0.18
-        tunnel_color: '#8c4e21'
-      shrubbery:
-        color: '#a1e81c'
-        opacity: 0.91
-        color_private: '#c1ed2e'
-        tunnel_color: '#e9b66c'
-      wood:
-        color: '#0de32f'
-        opacity: 0.91
-        color_private: '#07771a'
-        appear_at: 14
-  landuse:
-    color: '#513a06'
-    opacity: 0.41
-    visible: true
-    appear_at: 11
-    labels_at: 17
-    subtypes:
-      allotments:
-        color: '#e1e5e3'
-        opacity: 0.72
-        outline_color: '#826d4e'
-        pattern: chaos-3
-        pattern_at: 13
-      brownfield:
-        color: '#bf21f4'
-        opacity: 0.92
-        color_private: '#f3c91e'
-        pattern: chaos-1
-        pattern_at: 12
-      cemetery:
-        color: '#d7f65e'
-        opacity: 0.9
-        pattern: chaos-3
-        pattern_at: 11
-        by_pattern:
-          christian: grave_yard_jewish
-          jewish: grave_yard_jewish
-          muslim: grave_yard_muslim
-      commercial:
-        color: '#cec379'
-        opacity: 0.98
-        outline_color: '#86e729'
-        appear_at: 13
-      construction:
-        color: '#45cc22'
-        opacity: 0.86
-        color_private: '#1556e3'
-        appear_at: 13
-      depot:
-        color: '#4497a8'
-        opacity: 0.84
-        color_private: '#f9b3a5'
-        pattern: chaos-4
-        pattern_at: 11
-      education:
-        color: '#ecfc74'
-        opacity: 0.36
-        tunnel_color: '#f4b044'
-      farmland:
-        color: '#803bd1'
-        opacity: 0.26
-        color_private: '#8e241d'
-        outline_color: '#247382'
-        tunnel_color: '#2d1acd'
-        pattern: chaos-4
-        pattern_at: 11
-      farmyard:
-        color: '#a14749'
-        opacity: 0.77
-      garages:
-        color: '#2ba69c'
-        opacity: 0.92
-      greenfield:
-        color: '#a1447c'
-        opacity: 0.24
-        color_private: '#b33934'
-        tunnel_color: '#574467'
-        pattern: green-hatch
-        pattern_at: 14
-      industrial:
-        color: '#02b7f4'
-        opacity: 0.67
-        tunnel_color: '#29f6b7'
-        pattern: grave_yard_muslim
-        pattern_at: 10
-      landfill:
-        color: '#6c38c5'
-        opacity: 0.59
-        tunnel_color: '#847111'
-        appear_at: 12
-      military:
-        color: '#4d1cc6'
-        opacity: 0.27
-        pattern: null
-      quarry:
-        color: '#1881e3'
-        opacity: 0.88
-        color_private: '#ada60f'
-        outline_color: '#742044'
-        pattern: chaos-4
-        pattern_at: 13
-      railway:
-        color: '#6f4860'
-        opacity: 0.7
-      recreation_ground:
-        color: '#8703cc'
-        opacity: 0.79
-        color_private: '#92f062'
-        appear_at: 13
-        pattern: chaos-4
-        pattern_at: 12
-      religious:
-        color: '#08589a'
-        opacity: 0.45
-        outline_color: '#d6f2b6'
-        tunnel_color: '#41a3cb'
-        pattern: chaos-4
-        pattern_at: 10
-      residential:
-        color: '#5542e7'
-        opacity: 0.48
-        tunnel_color: '#834352'
-      retail:
-        color: '#dfe2a9'
-        opacity: 0.34
-        color_private: '#7abadd'
-        tunnel_color: '#1ad02e'
-      village_green:
-        color: '#6f7de8'
-        opacity: 0.57
-        appear_at: 11
-        pattern: grave_yard_muslim
-        pattern_at: 12
-  leisure:
-    color: '#6fb220'
-    opacity: 0.88
+    color: '#cd49ee'
+    opacity: 0.87
     visible: true
     appear_at: 12
+    labels_at: 15
+  buildings:
+    color: '#54648a'
+    opacity: 0.63
+    visible: true
+    appear_at: 16
+    labels_at: 17
+    border_color: '#b114f4'
+    extrusion_3d: false
+    osm_colour: true
+    materials:
+      bluestone: '#ee794a'
+      brick: '#5f9d8f'
+      cement_block: '#30cab3'
+      concrete: '#d71686'
+      glass: '#26879f'
+      limestone: '#5b8e63'
+      metal: '#fcedf8'
+      plaster: '#fc96e1'
+      sandstone: '#e17dac'
+      stone: '#e15cd8'
+      wood: '#3e727c'
+  cycleway:
+    color: '#639027'
+    opacity: 0.36
+    visible: true
+    appear_at: 12
+    labels_at: 14
+  green:
+    color: '#0ad78c'
+    opacity: 0.54
+    visible: true
+    appear_at: 11
+    labels_at: 15
+    subtypes:
+      flowerbed:
+        color: '#33fdec'
+        opacity: 0.4
+        color_private: '#38d868'
+      forest:
+        color: '#a6df33'
+        opacity: 0.77
+        color_private: '#7e9eac'
+        outline_color: '#34fe0c'
+        tunnel_color: '#733534'
+      garden:
+        color: '#0169a7'
+        opacity: 0.54
+        color_private: '#3d6588'
+        pattern_private: null
+      grass:
+        color: '#2667c2'
+        opacity: 0.56
+        color_private: '#3b8165'
+        appear_at: 12
+      grassland:
+        color: '#2257c3'
+        opacity: 0.84
+        color_private: '#1c0a11'
+        appear_at: 10
+      heath:
+        color: '#ced8a2'
+        opacity: 0.21
+        appear_at: 13
+      meadow:
+        color: '#92c9f0'
+        opacity: 0.53
+        color_private: '#b284d2'
+        appear_at: 11
+        pattern_private: military-hatch
+      park:
+        color: '#2c2e58'
+        opacity: 0.3
+        color_private: '#663f6b'
+        appear_at: 10
+        pattern_private: null
+      scrub:
+        color: '#9b4f51'
+        opacity: 0.23
+        appear_at: 14
+      shrubbery:
+        color: '#4186a3'
+        opacity: 0.78
+        color_private: '#80e723'
+        tunnel_color: '#ed9b4f'
+        appear_at: 10
+      wood:
+        color: '#f7cb8f'
+        opacity: 0.49
+        color_private: '#0dce38'
+        outline_color: '#424788'
+        tunnel_color: '#ea2032'
+  landuse:
+    color: '#991a49'
+    opacity: 0.61
+    visible: true
+    appear_at: 11
     labels_at: 13
+    subtypes:
+      allotments:
+        color: '#ebdb5a'
+        opacity: 0.85
+        color_private: '#efb775'
+        tunnel_color: '#c250ef'
+        appear_at: 14
+        pattern: grave_yard_muslim
+        pattern_at: 13
+      brownfield:
+        color: '#2ec731'
+        opacity: 0.67
+      cemetery:
+        color: '#969710'
+        opacity: 0.37
+        color_private: '#a1462d'
+        tunnel_color: '#595b5a'
+        pattern: null
+        by_pattern:
+          christian: green-hatch
+          jewish: grave_yard_jewish
+          muslim: chaos-2
+      commercial:
+        color: '#e4ec52'
+        opacity: 0.99
+        outline_color: '#ff4ed6'
+        appear_at: 13
+      construction:
+        color: '#82a9f9'
+        opacity: 0.69
+      depot:
+        color: '#3321cc'
+        opacity: 0.82
+        tunnel_color: '#c848ac'
+        appear_at: 12
+        pattern: grave_yard_jewish
+        pattern_at: 14
+      education:
+        color: '#21233d'
+        opacity: 0.26
+        tunnel_color: '#303833'
+      farmland:
+        color: '#8e2b70'
+        opacity: 0.3
+      farmyard:
+        color: '#46e875'
+        opacity: 0.95
+        color_private: '#23e2f8'
+      garages:
+        color: '#0e75ea'
+        opacity: 0.44
+        appear_at: 14
+        pattern: grave_yard_christian
+        pattern_at: 10
+      greenfield:
+        color: '#af8626'
+        opacity: 0.85
+        tunnel_color: '#28fc9b'
+      industrial:
+        color: '#9a4d6a'
+        opacity: 0.55
+        tunnel_color: '#86705c'
+        pattern: chaos-1
+        pattern_at: 10
+      landfill:
+        color: '#df48e5'
+        opacity: 0.17
+        color_private: '#b36e6c'
+        outline_color: '#41cc0e'
+        tunnel_color: '#e98c65'
+      military:
+        color: '#f0b911'
+        opacity: 0.51
+        appear_at: 10
+        pattern: null
+      quarry:
+        color: '#d2edbd'
+        opacity: 0.63
+        outline_color: '#1997ad'
+        pattern: green-hatch
+        pattern_at: 12
+      railway:
+        color: '#6f3dad'
+        opacity: 0.19
+        appear_at: 11
+      recreation_ground:
+        color: '#4e1480'
+        opacity: 0.27
+      religious:
+        color: '#4213fd'
+        opacity: 0.78
+        color_private: '#c9ee35'
+        outline_color: '#2e97ba'
+        appear_at: 13
+      residential:
+        color: '#3e793d'
+        opacity: 0.76
+        outline_color: '#bd4efa'
+      retail:
+        color: '#886c40'
+        opacity: 0.99
+        color_private: '#54d967'
+        outline_color: '#f5a224'
+        tunnel_color: '#09972f'
+      village_green:
+        color: '#a002e2'
+        opacity: 0.79
+        outline_color: '#dbf9ce'
+        pattern: chaos-1
+        pattern_at: 13
+  leisure:
+    color: '#b439af'
+    opacity: 0.54
+    visible: false
+    appear_at: 11
+    labels_at: 11
     sports:
-      markings_at: 14
+      markings_at: 15
       default:
-        color: '#31d71b'
-        outline_color: '#fe7f04'
-        length: 102
+        color: '#ef0dd0'
+        outline_color: '#05b60c'
+        length: 112
       values:
         basketball:
-          color: '#3b7ac9'
-          outline_color: '#08af77'
-          length: 186
+          color: '#5d99d8'
+          outline_color: '#743740'
+          length: 60
         boules:
-          color: '#e33a31'
-          outline_color: '#abc85f'
-          length: 134
+          color: '#85d4fb'
+          outline_color: '#8c0b7c'
+          length: 188
         soccer:
-          color: '#81586b'
-          outline_color: '#ee7bcf'
-          length: 82
+          color: '#573def'
+          outline_color: '#5bf1f6'
+          length: 60
         tennis:
-          color: '#2a5207'
-          outline_color: '#5546ad'
-          length: 113
+          color: '#d0a29c'
+          outline_color: '#90193f'
+          length: 128
     subtypes:
       dog_park:
-        color: '#a1f913'
-        opacity: 0.71
-        appear_at: 11
+        color: '#30b820'
+        opacity: 0.89
+        appear_at: 13
       fitness_station:
-        color: '#a0c0df'
-        opacity: 0.77
-        outline_color: '#d940bb'
+        color: '#0cf137'
+        opacity: 0.71
+        color_private: '#013ab4'
       outdoor_seating:
-        color: '#c10b3c'
-        opacity: 0.32
-        color_private: '#786083'
+        color: '#d76fa2'
+        opacity: 0.28
+        tunnel_color: '#5c7202'
       pitch:
-        color: '#39bdf0'
-        opacity: 0.46
-        outline_color: '#9ca48d'
-        tunnel_color: '#fb351c'
-        appear_at: 11
+        color: '#f22741'
+        opacity: 0.48
+        color_private: '#9d2339'
+        outline_color: '#958c6a'
       playground:
-        color: '#bf3ef1'
-        opacity: 0.44
-        color_private: '#0ea79d'
+        color: '#9cba27'
+        opacity: 0.3
   pedestrian:
-    color: '#6f8977'
-    opacity: 0.41
+    color: '#5781e4'
+    opacity: 0.87
     visible: true
-    appear_at: 15
+    appear_at: 16
     labels_at: 16
     subtypes:
       footway:
-        color: '#4e3d02'
-        opacity: 0.78
-        color_private: '#8f627a'
-        outline_color: '#8f6d23'
-        tunnel_color: '#3c9753'
+        color: '#c2ba7c'
+        opacity: 0.75
+        outline_color: '#837fea'
       path:
-        color: '#1e45f4'
-        opacity: 0.9
-        outline_color: '#6fa835'
-        appear_at: 14
+        color: '#d462de'
+        opacity: 0.62
+        color_private: '#6d294b'
+        outline_color: '#c8cd8e'
+        tunnel_color: '#36aa28'
       pedestrian:
-        color: '#03e52a'
-        opacity: 0.37
+        color: '#e429a8'
+        opacity: 0.65
+        outline_color: '#fe3984'
       steps:
-        color: '#bacff0'
-        opacity: 0.78
-        color_private: '#ae953a'
-        outline_color: '#483bc4'
-        appear_at: 16
+        color: '#044c4a'
+        opacity: 0.48
   poi:
-    color: '#cf81c2'
-    opacity: 0.67
-    visible: true
-    appear_at: 15
-    labels_at: 16
+    color: '#cf0650'
+    opacity: 0.59
+    visible: false
+    appear_at: 16
+    labels_at: 18
     subtypes:
       company:
-        color: '#ba6049'
-        opacity: 0.81
-        tunnel_color: '#082b19'
-        appear_at: 16
+        color: '#adecc8'
+        opacity: 0.67
+        color_private: '#4a2afe'
+        outline_color: '#700490'
       memorial:
-        color: '#5b8dcd'
-        opacity: 0.66
+        color: '#0377bf'
+        opacity: 0.91
+        color_private: '#94604c'
+        outline_color: '#85db4e'
+        tunnel_color: '#3cdd9c'
+        appear_at: 16
   public_transport:
-    color: '#50190e'
-    opacity: 0.24
+    color: '#4b0489'
+    opacity: 0.25
     visible: true
     appear_at: 11
-    labels_at: 14
+    labels_at: 12
     swatch_colors:
-    - '#5a48da'
-    - '#80e34e'
+    - '#0d0d91'
+    - '#bc5cda'
     subtypes:
       bus:
-        color: '#1648bc'
-        opacity: 0.51
-        outline_color: '#6b405b'
+        color: '#01a148'
+        opacity: 0.43
+        outline_color: '#7ec63f'
+        tunnel_color: '#ac7c55'
       subway:
-        color: '#0ec242'
-        opacity: 0.78
-        tunnel_color: '#aef9e7'
+        color: '#aa3c58'
+        opacity: 0.46
+        outline_color: '#489416'
       tram:
-        color: '#be7e0a'
-        opacity: 0.15
-        tunnel_color: '#ca4aa1'
-        appear_at: 11
+        color: '#c6c07f'
+        opacity: 0.18
   railway:
-    color: '#b642b5'
-    opacity: 0.18
-    visible: true
-    appear_at: 12
-    labels_at: 12
+    color: '#673a7a'
+    opacity: 0.74
+    visible: false
+    appear_at: 11
+    labels_at: 14
     subtypes:
       miniature:
-        color: '#20a03e'
-        opacity: 0.92
-        outline_color: '#c81f4f'
-        tunnel_color: '#bcbc0d'
+        color: '#0c68f0'
+        opacity: 0.16
+        color_private: '#f6ba87'
+        tunnel_color: '#adc8d6'
       rail:
-        color: '#89ca9e'
-        opacity: 0.24
-        outline_color: '#293f29'
-        tunnel_color: '#b43b94'
-        appear_at: 16
+        color: '#6eb2ce'
+        opacity: 0.7
+        color_private: '#873a91'
+        tunnel_color: '#88a24d'
+        appear_at: 14
       subway:
-        color: '#dd77c2'
-        opacity: 0.32
-        tunnel_color: '#fbdac7'
+        color: '#faa926'
+        opacity: 0.43
+        tunnel_color: '#bece02'
       tram:
-        color: '#43743d'
-        opacity: 0.28
-        color_private: '#5e28a3'
-        tunnel_color: '#dbf1e3'
+        color: '#300c7c'
+        opacity: 0.5
+        color_private: '#955635'
+        tunnel_color: '#4b0412'
   roads:
-    color: '#7e5836'
-    opacity: 0.8
+    color: '#be22dd'
+    opacity: 0.95
     visible: true
-    appear_at: 12
-    labels_at: 12
+    appear_at: 14
+    labels_at: 18
     subtypes:
       busway:
-        color: '#5ab30d'
-        opacity: 0.79
-        outline_color: '#eff6ae'
-      living_street:
-        color: '#f90e3a'
-        opacity: 0.17
-        outline_color: '#4b6408'
-      motorway:
-        color: '#e8d040'
-        opacity: 1.0
-        outline_color: '#9d4526'
-        tunnel_color: '#b57de4'
-      motorway_link:
-        color: '#eaec75'
+        color: '#52a509'
         opacity: 0.57
-        outline_color: '#893ce1'
-        tunnel_color: '#396327'
+        outline_color: '#8aff04'
+        tunnel_color: '#d71f1d'
+        appear_at: 16
+      living_street:
+        color: '#0cd164'
+        opacity: 0.53
+        outline_color: '#b61678'
+      motorway:
+        color: '#e3c170'
+        opacity: 0.95
+        outline_color: '#7e815f'
+        tunnel_color: '#732e7f'
+      motorway_link:
+        color: '#292ade'
+        opacity: 0.49
+        outline_color: '#9008bc'
       primary:
-        color: '#cda54b'
-        opacity: 0.34
-        color_private: '#2902dd'
-        outline_color: '#c5c9dc'
+        color: '#86778c'
+        opacity: 0.82
+        outline_color: '#268443'
       primary_link:
-        color: '#52720c'
-        opacity: 0.42
-        outline_color: '#d93333'
-        appear_at: 14
-      residential:
-        color: '#144f7b'
-        opacity: 0.27
-        outline_color: '#5730bf'
-      secondary:
-        color: '#dce0fa'
-        opacity: 0.48
-        outline_color: '#c8dbbb'
-      secondary_link:
-        color: '#699772'
-        opacity: 0.59
-        outline_color: '#64900d'
-        tunnel_color: '#3d3968'
-        appear_at: 15
-      service:
-        color: '#46857b'
-        opacity: 0.25
-        outline_color: '#c9aebd'
-      tertiary:
-        color: '#eb5e70'
+        color: '#ed3250'
         opacity: 0.91
-        color_private: '#2eb2c7'
-        outline_color: '#ab6b9a'
-        tunnel_color: '#fc70b9'
-      tertiary_link:
-        color: '#5d0c60'
-        opacity: 0.96
-        outline_color: '#37643f'
-      track:
-        color: '#46ecbb'
-        opacity: 0.41
-        outline_color: '#912843'
+        outline_color: '#4b00e1'
+        tunnel_color: '#bcdfaa'
         appear_at: 13
+      residential:
+        color: '#f9192e'
+        opacity: 0.79
+        outline_color: '#4614d0'
+        appear_at: 16
+      secondary:
+        color: '#06be22'
+        opacity: 0.95
+        color_private: '#33b76a'
+        outline_color: '#10ff53'
+      secondary_link:
+        color: '#caaf4a'
+        opacity: 0.5
+        outline_color: '#5e6c46'
+        tunnel_color: '#9d2d41'
+      service:
+        color: '#16f41b'
+        opacity: 0.43
+        outline_color: '#4fab25'
+        tunnel_color: '#f34b01'
+      tertiary:
+        color: '#874a10'
+        opacity: 0.59
+        outline_color: '#832a89'
+      tertiary_link:
+        color: '#c3fe31'
+        opacity: 0.77
+        outline_color: '#a3415e'
+        tunnel_color: '#3409ad'
+        appear_at: 14
+      track:
+        color: '#b699a5'
+        opacity: 0.22
+        tunnel_color: '#48eeb8'
       trunk:
-        color: '#06e90b'
-        opacity: 0.19
-        color_private: '#d6b2e2'
-        outline_color: '#1f6274'
-        tunnel_color: '#fe68eb'
-      trunk_link:
-        color: '#4d254f'
-        opacity: 0.2
-        outline_color: '#b1bfd4'
-      unclassified:
-        color: '#a75bdd'
+        color: '#744725'
         opacity: 0.89
-        color_private: '#ff52c6'
-        outline_color: '#e39d18'
-        tunnel_color: '#af4fd1'
+        color_private: '#22647c'
+        outline_color: '#9ee911'
+      trunk_link:
+        color: '#4f1d62'
+        opacity: 0.9
+        outline_color: '#f366f9'
+      unclassified:
+        color: '#c84020'
+        opacity: 0.2
+        outline_color: '#6eabd1'
   street_furniture:
-    color: '#6ae802'
-    opacity: 0.39
+    color: '#964c71'
+    opacity: 0.31
     visible: true
     appear_at: 18
     labels_at: 18
     subtypes:
       artwork:
-        color: '#47789a'
-        opacity: 0.66
-        tunnel_color: '#ee5c56'
+        color: '#ea6807'
+        opacity: 0.97
+        color_private: '#8f42c0'
       assembly_point:
-        color: '#af8e40'
-        opacity: 0.25
-        color_private: '#9bf022'
+        color: '#be74b5'
+        opacity: 0.19
+        color_private: '#b3667a'
+        tunnel_color: '#b498ba'
+        appear_at: 18
       atm:
-        color: '#d375f9'
-        opacity: 0.58
-        color_private: '#70c953'
-        outline_color: '#9e7f33'
-        appear_at: 18
+        color: '#248572'
+        opacity: 0.71
+        outline_color: '#074174'
+        tunnel_color: '#f74196'
       bench:
-        color: '#8b95a4'
-        opacity: 0.65
-        color_private: '#fd8245'
-        outline_color: '#a88e14'
-      bicycle_rental:
-        color: '#104400'
-        opacity: 0.4
-        color_private: '#097cd1'
+        color: '#055f0b'
+        opacity: 0.58
+        color_private: '#532914'
+        tunnel_color: '#403c62'
         appear_at: 18
+      bicycle_rental:
+        color: '#04865b'
+        opacity: 0.31
       bicycle_repair_station:
-        color: '#7aa64a'
-        opacity: 0.61
-        tunnel_color: '#8fe92f'
+        color: '#dae7c2'
+        opacity: 0.31
+        tunnel_color: '#399a4f'
       bollard:
-        color: '#5e6609'
-        opacity: 0.41
+        color: '#12c47f'
+        opacity: 0.19
+        color_private: '#7d05bb'
         appear_at: 18
       bus_trap:
-        color: '#84f8f6'
-        opacity: 0.17
+        color: '#151898'
+        opacity: 0.28
       car_sharing:
-        color: '#8119b4'
-        opacity: 0.97
+        color: '#4bbf35'
+        opacity: 0.88
+        color_private: '#9593b9'
       charging_station:
-        color: '#c34866'
-        opacity: 0.97
+        color: '#4925a1'
+        opacity: 0.78
       clock:
-        color: '#871e40'
-        opacity: 0.52
-        color_private: '#38ea85'
-        outline_color: '#3e1c30'
+        color: '#4e6fcb'
+        opacity: 0.63
+        color_private: '#64a443'
       cycle_barrier:
-        color: '#2ddc42'
-        opacity: 0.86
-        outline_color: '#fa14c5'
+        color: '#336e59'
+        opacity: 0.15
+        tunnel_color: '#d3eaf0'
       defibrillator:
-        color: '#27f6f8'
-        opacity: 0.41
-        outline_color: '#7206f3'
-        appear_at: 18
-      dog_toilet:
-        color: '#5ba28a'
-        opacity: 0.81
-        color_private: '#853bbf'
-        outline_color: '#ebd33b'
-        tunnel_color: '#ab7ad2'
-      drinking_water:
-        color: '#d7e8a3'
-        opacity: 0.32
-        outline_color: '#6eef02'
-      entrance:
-        color: '#d55744'
-        opacity: 0.2
-      fence:
-        color: '#783c96'
+        color: '#9252ab'
         opacity: 0.77
-        color_private: '#55b974'
-        outline_color: '#e114d9'
+        tunnel_color: '#44b834'
+      dog_toilet:
+        color: '#7e5de3'
+        opacity: 0.38
+      drinking_water:
+        color: '#9c5911'
+        opacity: 0.76
+        outline_color: '#8c876f'
+      entrance:
+        color: '#400ce1'
+        opacity: 0.83
+        appear_at: 18
+      fence:
+        color: '#af1294'
+        opacity: 0.55
       fire_extinguisher:
-        color: '#a61644'
-        opacity: 0.18
-        tunnel_color: '#d9dea7'
+        color: '#7f18fb'
+        opacity: 0.59
+        tunnel_color: '#741405'
+        appear_at: 18
       fire_hose:
-        color: '#ffe3ec'
-        opacity: 0.81
+        color: '#85e1a6'
+        opacity: 0.18
       fire_hydrant:
-        color: '#5e6f86'
-        opacity: 0.41
+        color: '#5e2d84'
+        opacity: 0.4
+        tunnel_color: '#72d110'
+        appear_at: 18
       fountain:
-        color: '#589d5f'
-        opacity: 0.44
+        color: '#0055a9'
+        opacity: 0.37
+        tunnel_color: '#711630'
       gate:
-        color: '#4a38f0'
-        opacity: 0.75
+        color: '#8e0dd0'
+        opacity: 0.72
         appear_at: 18
       give_box:
-        color: '#459ad8'
-        opacity: 0.72
-        color_private: '#0d006d'
-        tunnel_color: '#b7fdac'
-        appear_at: 18
+        color: '#578661'
+        opacity: 0.6
+        tunnel_color: '#b28289'
       life_ring:
-        color: '#94d55f'
-        opacity: 0.7
-        tunnel_color: '#6f1a78'
+        color: '#f8e509'
+        opacity: 0.69
+        color_private: '#0b0f98'
+        outline_color: '#9eb9cf'
         appear_at: 18
       lift_gate:
-        color: '#598e0f'
-        opacity: 0.83
-        tunnel_color: '#ef257c'
+        color: '#aa89e5'
+        opacity: 0.35
+        appear_at: 18
       lounger:
-        color: '#dc8912'
-        opacity: 0.18
-        tunnel_color: '#64ed9b'
-        appear_at: 18
+        color: '#0c420c'
+        opacity: 0.4
       meeting_point:
-        color: '#2a930e'
-        opacity: 0.37
+        color: '#a74b8b'
+        opacity: 0.22
+        color_private: '#433534'
       parcel_locker:
-        color: '#95fd1c'
-        opacity: 0.88
-        appear_at: 18
+        color: '#b31641'
+        opacity: 0.18
+        outline_color: '#23598d'
       phone:
-        color: '#6c4c59'
+        color: '#538982'
         opacity: 0.45
-        tunnel_color: '#c1e9b7'
+        outline_color: '#4a0945'
       photo_booth:
-        color: '#a8d9f9'
-        opacity: 0.15
+        color: '#cc54fb'
+        opacity: 0.6
       planter:
-        color: '#3acf78'
-        opacity: 0.44
-        outline_color: '#77f53f'
+        color: '#66cc5f'
+        opacity: 0.9
+        color_private: '#0055a8'
+        tunnel_color: '#6b5248'
       post_box:
-        color: '#c96c9e'
-        opacity: 0.56
-        outline_color: '#064515'
+        color: '#e55aa2'
+        opacity: 0.93
+        color_private: '#5b013a'
+        outline_color: '#9f8602'
         appear_at: 18
       public_bookcase:
-        color: '#ee4792'
-        opacity: 0.98
-      recycling:
-        color: '#a73b1b'
-        opacity: 0.87
-        tunnel_color: '#8c4bff'
-      street_lamp:
-        color: '#9770eb'
-        opacity: 0.76
-        tunnel_color: '#f552be'
-      taxi:
-        color: '#df27dc'
-        opacity: 0.95
-        color_private: '#c29386'
-        outline_color: '#b75e40'
-        tunnel_color: '#406ce7'
-      toilets:
-        color: '#3d28c1'
+        color: '#f1fc7c'
         opacity: 0.86
+        color_private: '#11ce2d'
+      recycling:
+        color: '#f4efc6'
+        opacity: 0.96
+      street_lamp:
+        color: '#b8fc07'
+        opacity: 0.75
+        outline_color: '#49cf9b'
+      taxi:
+        color: '#53d57a'
+        opacity: 0.78
+      toilets:
+        color: '#2dfab5'
+        opacity: 0.62
       vending_machine:
-        color: '#07bd5c'
-        opacity: 0.98
-        color_private: '#697bba'
-        outline_color: '#a2b881'
+        color: '#5fc9a2'
+        opacity: 0.29
       waste_basket:
-        color: '#57445c'
-        opacity: 0.45
-        outline_color: '#662874'
+        color: '#111429'
+        opacity: 0.49
+        color_private: '#5b599d'
   trees:
-    color: '#46e132'
-    opacity: 0.23
-    visible: false
-    appear_at: 17
-    labels_at: 18
+    color: '#edf88d'
+    opacity: 0.47
+    visible: true
+    appear_at: 14
+    labels_at: 15
     subtypes:
       hedge:
-        color: '#a8b962'
-        opacity: 0.71
-        outline_color: '#bc3d75'
-      tree:
-        color: '#876c57'
-        opacity: 0.39
-        by_color:
-          broadleaved: '#693952'
-          needleleaved: '#b6361f'
+        color: '#aaacac'
+        opacity: 0.26
+        color_private: '#f7af3e'
+        outline_color: '#95bb20'
+        tunnel_color: '#e15e27'
         appear_at: 17
+      tree:
+        color: '#225839'
+        opacity: 0.4
+        by_color:
+          broadleaved: '#d60eca'
+          needleleaved: '#9f5350'
       tree_row:
-        color: '#eaa315'
-        opacity: 0.55
+        color: '#b17fa5'
+        opacity: 0.85
   water:
-    color: '#79a57e'
-    opacity: 0.75
+    color: '#b49aea'
+    opacity: 0.36
     visible: true
-    appear_at: 13
-    labels_at: 16
+    appear_at: 14
+    labels_at: 17
     subtypes:
       canal:
-        color: '#508db4'
-        opacity: 0.75
-        outline_color: '#011dc9'
+        color: '#b979e2'
+        opacity: 0.66
       ditch:
-        color: '#057244'
-        opacity: 0.45
+        color: '#b36f22'
+        opacity: 0.27
+        color_private: '#10fd84'
       river:
-        color: '#977940'
-        opacity: 0.7
-        tunnel_color: '#b030a9'
-        appear_at: 10
+        color: '#83cd23'
+        opacity: 0.23
       stream:
-        color: '#c91e81'
-        opacity: 0.72
-        color_private: '#69b9eb'
+        color: '#cb9e2f'
+        opacity: 0.53
+        color_private: '#df386a'
       wetland:
-        color: '#bce504'
-        opacity: 0.47
-        outline_color: '#3527a9'
+        color: '#bab958'
+        opacity: 0.89
+        color_private: '#1d841b'
   indoor:
-    appear_at: 17
-    level_height: 6.15
-    slab: 1.2
-    volume_ratio: 0.5
-    floor_opacity: 0.95
-    volume_opacity: 0.69
+    appear_at: 15
+    level_height: 5.76
+    slab: 1.25
+    volume_ratio: 0.95
+    floor_opacity: 0.46
+    volume_opacity: 0.28
     subtypes:
       platform:
-        color: '#c711c6'
+        color: '#d9c304'
       footway:
-        color: '#d18405'
+        color: '#7fc9f0'
       corridor:
-        color: '#d5b243'
+        color: '#06f3d3'
       pedestrian:
-        color: '#c8a4a0'
+        color: '#8a4a7c'
       steps:
-        color: '#0b2032'
+        color: '#aedece'
       room:
-        color: '#151582'
+        color: '#769b83'
       area:
-        color: '#4d36ef'
+        color: '#a1f421'
       wall:
-        color: '#a35916'
+        color: '#fe31be'
       elevator:
-        color: '#6078da'
+        color: '#35a62a'
       escalator:
-        color: '#1b3b5c'
+        color: '#1e6b55'
       arrow:
-        color: '#065c7f'
+        color: '#92ac88'
